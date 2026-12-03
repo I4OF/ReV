@@ -1,0 +1,44 @@
+{
+  "test_date_utc": "2026-11-27",
+  "scope": "External developer-only QEMU user + real AOSP Bionic smoke-test inputs; absent from distributed APK and source archive.",
+  "runtime_inputs": [
+    {
+      "name": "qemu-user.deb",
+      "url": "https://deb.debian.org/debian/pool/main/q/qemu/qemu-user_10.0.13+ds-0+deb13u1_amd64.deb",
+      "bytes": 71089852,
+      "sha256": "ca6ede739327a20ae5a3498230c8a3a9a072c586e131bc6bcc1201eb1725e336",
+      "redistributed": false,
+      "authentication": "SHA-256 matches official Debian trixie Packages.xz metadata."
+    },
+    {
+      "name": "com.android.runtime-arm64.apex",
+      "url": "https://android.googlesource.com/platform/prebuilts/runtime/+/refs/heads/android13-release/mainline/runtime/apex/com.android.runtime-arm64.apex?format=TEXT",
+      "bytes": 8005092,
+      "sha256": "fdae2512aa90cb6b067c7db3ae81051cd7a1bc0a24925bf66c4c624a0520940e",
+      "redistributed": false,
+      "aosp_git_blob_sha1": "c100ff5b6886dca6daba5317c164a0711cc13884",
+      "transfer_encoding": "Decode Gitiles format=TEXT base64 before validating."
+    },
+    {
+      "name": "liblog.so",
+      "url": "https://android.googlesource.com/platform/prebuilts/runtime/+/refs/heads/android13-release/mainline/platform/impl/arm64/liblog.so?format=TEXT",
+      "bytes": 62176,
+      "sha256": "f1fefe109f013f94d5643cc0e40bbdbe011aa76c3174cd2a42ef0469e11aba49",
+      "redistributed": false,
+      "aosp_git_blob_sha1": "9d2c3f5225b0acb2932070f630d28b9e5509893d",
+      "transfer_encoding": "Decode Gitiles format=TEXT base64 before validating."
+    },
+    {
+      "name": "libc++.so",
+      "url": "https://android.googlesource.com/platform/prebuilts/vndk/v33/+/refs/heads/main/arm64/arch-arm64-armv8-a/shared/vndk-sp/libc++.so?format=TEXT",
+      "bytes": 704528,
+      "sha256": "58439a0b84a485062c28a931c596ebbd358dd9f9eaedb705578342aae420a82c",
+      "redistributed": false,
+      "aosp_git_blob_sha1": "db932bf58d8e868863a590d928d890ccabfa79c6",
+      "transfer_encoding": "Decode Gitiles format=TEXT base64 before validating."
+    }
+  ],
+  "extraction": "QEMU usr/bin/qemu-aarch64 extracted from Debian package; APEX apex_payload.img ext4 extracted using official Debian e2fsprogs debugfs; real implementation libraries placed under test sysroot/system/lib64. No API stub substitutions.",
+  "aosp_source_licenses": "See the corresponding official AOSP repositories. External binaries are not redistributed here.",
+  "device_gameplay_tested": false
+}
