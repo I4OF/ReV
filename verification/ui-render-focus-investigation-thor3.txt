@@ -1,0 +1,38 @@
+Robolectric host-focus investigation — 28 November 2026
+
+Observed actual row isFocused=true, clickable=true and enabled=true, but Activity.getCurrentFocus() returned null.
+
+Verified with javap against org.robolectric:shadows-framework:4.18:
+ShadowActivity.setCurrentFocus(View) writes its currentFocus field; ShadowActivity.getCurrentFocus() returns that field directly. The host shadow does not infer it from View.requestFocusFromTouch().
+
+The final harness first requests focus through the genuine View API, asserts that focus, then explicitly synchronizes ShadowActivity to that same View before testing the unchanged app controller-A dispatch. This is host framework bookkeeping; no Android app source change was made for this.
+
+Preserved pre-correction test trace:
+warning: [options] system modules path not set in conjunction with -source 17
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+1 warning
+warning: [options] system modules path not set in conjunction with -source 17
+1 warning
+JUnit version 4.13.2
+.Invalid ID 0x00000000.
+RENDERED /workspace/scratch/c5f56f15d36a/thor3-work/Thor-GTAV-Native-0.5.0-thor2-source/build/thor/ui-render/renders/host-ownership-960x540.png (actual ThorActivity)
+Invalid ID 0x00000000.
+RENDERED /workspace/scratch/c5f56f15d36a/thor3-work/Thor-GTAV-Native-0.5.0-thor2-source/build/thor/ui-render/renders/host-home-960x540.png (actual ThorActivity)
+Invalid ID 0x00000000.
+RENDERED /workspace/scratch/c5f56f15d36a/thor3-work/Thor-GTAV-Native-0.5.0-thor2-source/build/thor/ui-render/renders/host-graphics-960x540.png (actual SettingsActivity)
+Controller focus: requested=true current=null clickable=true enabled=true
+E
+Time: 5.109
+There was 1 failure:
+1) renderActualMenus(com.gtavrecomp.app.ThorUiRenderTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.gtavrecomp.app.ThorUiRenderTest.renderActualMenus(ThorUiRenderTest.java:63)
+	Suppressed: org.robolectric.android.internal.AndroidTestEnvironment$UnExecutedRunnablesException: Main looper has queued unexecuted runnables. This might be the cause of the test failure. You might need a shadowOf(Looper.getMainLooper()).idle() call.
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+

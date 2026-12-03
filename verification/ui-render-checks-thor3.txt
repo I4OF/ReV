@@ -1,0 +1,35 @@
+Actual Android View host rendering — 28 November 2026
+Robolectric 4.18 native graphics, API35, no installed APK/device/game execution.
+Command: python3 tools/thor/run_ui_render.py --sdk <Android SDK35> --robolectric <external developer dependencies>
+
+warning: [options] system modules path not set in conjunction with -source 17
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+1 warning
+warning: [options] system modules path not set in conjunction with -source 17
+1 warning
+JUnit version 4.13.2
+.Invalid ID 0x00000000.
+RENDERED /workspace/scratch/c5f56f15d36a/thor3-work/Thor-GTAV-Native-0.5.0-thor2-source/build/thor/ui-render/renders/host-ownership-960x540.png (actual ThorActivity)
+Invalid ID 0x00000000.
+RENDERED /workspace/scratch/c5f56f15d36a/thor3-work/Thor-GTAV-Native-0.5.0-thor2-source/build/thor/ui-render/renders/host-home-960x540.png (actual ThorActivity)
+Invalid ID 0x00000000.
+RENDERED /workspace/scratch/c5f56f15d36a/thor3-work/Thor-GTAV-Native-0.5.0-thor2-source/build/thor/ui-render/renders/host-graphics-960x540.png (actual SettingsActivity)
+Invalid ID 0x00000000.
+RENDERED /workspace/scratch/c5f56f15d36a/thor3-work/Thor-GTAV-Native-0.5.0-thor2-source/build/thor/ui-render/renders/host-ownership-800x360.png (actual ThorActivity)
+Invalid ID 0x00000000.
+RENDERED /workspace/scratch/c5f56f15d36a/thor3-work/Thor-GTAV-Native-0.5.0-thor2-source/build/thor/ui-render/renders/host-home-800x360.png (actual ThorActivity)
+Invalid ID 0x00000000.
+RENDERED /workspace/scratch/c5f56f15d36a/thor3-work/Thor-GTAV-Native-0.5.0-thor2-source/build/thor/ui-render/renders/host-graphics-800x360.png (actual SettingsActivity)
+Invalid ID 0x00000000.
+RENDERED /workspace/scratch/c5f56f15d36a/thor3-work/Thor-GTAV-Native-0.5.0-thor2-source/build/thor/ui-render/renders/host-presets-960x540.png (actual SettingsActivity)
+Invalid ID 0x00000000.
+RENDERED /workspace/scratch/c5f56f15d36a/thor3-work/Thor-GTAV-Native-0.5.0-thor2-source/build/thor/ui-render/renders/host-storage-960x540.png (actual StorageActivity)
+
+Time: 6.475
+
+OK (1 test)
+
+
+Scope: ownership gate, disabled Play without installed media, actual RB category navigation, focused A opening/cancelling value picker (documented ShadowActivity focus synchronization), 8 actual PNGs and read-only Storage inspection.
+Final render app classfiles, compiled resources, manifest and source hashes match the signed APK build exactly.

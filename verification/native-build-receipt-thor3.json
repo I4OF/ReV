@@ -1,0 +1,19 @@
+{
+  "sdk_import_receipt_sha256": "ff0cfb735bd0f634a0d4e15360fd89113061842dd0d9d92676cf41c4543676a5",
+  "native_libraries": {
+    "libgtav_fast.so": "4ddce6f58a09c78d7945650ef4f0ffc21dbb8e0e5d7dfa890459571db9216877",
+    "libgtav_setup.so": "fbfb7d7d5d1be28c3687d1fe2b3388c2d163302f68268769d4e8ba306669bda9",
+    "libmain.so": "39c149bf3ce763f40858c7db9d16cd537a4da294feef7f7a636ed0fbc69df8dd",
+    "libgtav_driver.so": "17ef7e8b2bc74382628fe587b64acbd1464c2df4557c80e0aed0e6dcddfafef1",
+    "libmain_hook.so": "8b03326ac8752c534906a3878348463c0746edff87ab4a4e31f321b04e7d07c2",
+    "libhook_impl.so": "381a2fe486878194f57864ebea7cbb7ee344e37d4b6d21f012114bb5fdedb24e",
+    "libfile_redirect_hook.so": "cb333feb00af8b242aedbc214d7bedabe6f96e95c8b2f3f84c902e58a24709e6",
+    "libgsl_alloc_hook.so": "61d197e8f944346248c0645ba9196e827db61b00b84d2dfc064a84e055961bfd"
+  },
+  "game_interface_sha256": {
+    "gtav_hooks.h": "cc75b75339d38886c35e44328ac743f0f94c2f7dbe0404248e21b2effa5de8d3",
+    "gtav_game.exports": "3cce928540629431b6b4aaeaf8ba074867c51c938bebb1a73b001aee743eeca8"
+  },
+  "target": "aarch64-linux-android30",
+  "ndk_revision": "29.0.14206865"
+}

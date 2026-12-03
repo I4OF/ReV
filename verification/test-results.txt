@@ -1,0 +1,125 @@
+THOR GTA V NATIVE — thor3 verification report
+28 November 2026 · UI and storage-maintenance release
+
+RELEASE IDENTITY
+APK: Thor-GTAV-Native-0.5.0-thor3.apk
+Package: dev.thor.gtav
+Version: 0.5.0-thor3 (versionCode 5003)
+Bytes: 181653541
+SHA-256: 6b873b046a1305301b3cd1d4a7dd953d5dfcf647862a3dfa2735906420a805b6
+Minimum Android API: 30; target API: 34; ARM64; Vulkan 1.2.
+Same Thor signing certificate as thor2: b8bd96c9a4681969bb4c8a41c806cc1b14df8a6bb7bb3b5cdb06a7de39c34a18
+
+FRESH BUILD / PACKAGE CHECKS
+PASS: Java compilation.
+PASS: Android resource compilation/linking.
+PASS: ARM64 ELF dependency/symbol closure.
+PASS: Game import codegen partition coverage.
+PASS: APK v3 signature.
+PASS: 16 KiB ZIP alignment.
+PASS: 30 app/SDL Java source files plus generated R compiled with JDK 21 javac, source/target 17.
+PASS: 19 Android resource files; manifest and all source/resource hashes match the completed APK build metadata.
+PASS: Native ARM64 host, installer, launcher and driver modules built with the retained matching NDK r29 toolchain.
+Native game interface retained: 57 hooks, 106 imported game functions, 9 bridge symbols.
+88 third-party license/notice files embedded, including the font/artwork notices.
+
+ACTUAL ANDROID UI CODE: HOST RENDERING
+PASS: Robolectric 4.18, API 35 instrumented Android runtime, native graphics renderer.
+PASS: Ownership, Home and Graphics at 960x540 and 800x360 dp/pixels (mdpi, font scale 1).
+PASS: Presets and read-only Storage and cleanup at 960x540.
+PASS: Controller RB changes the actual SettingsActivity category; focused A opens the actual value picker, then cancels it.
+All eight renders use the same Java/resources/manifest hashes as the final APK.
+Visual review caught and corrected baseline-aligned Home tiles and compact-screen spacing. All five Home tiles fit at 800x360.
+The Storage screen shows its three cleanup actions before the detailed inventory.
+
+The test uses genuine Android Activity/View code on a host. It does not install or execute the APK, run ARM64 libraries, emulate a complete phone, load a game or measure game performance.
+Home is correctly locked in the fixture. The host cannot load the ARM64 native installer, and no installation receipt or game data is fabricated.
+A focus-test failure was investigated and retained: Robolectric ShadowActivity keeps its own currentFocus field. The final harness synchronizes that shadow to the view after its public requestFocusFromTouch succeeds, then invokes the unmodified app key handler. No app focus workaround or native-game success was invented.
+
+ACTUAL NATIVE IN-GAME MENU CODE: HOST RENDERING
+PASS: Actual Android menu.cpp and matching ImGui compiled on host; real ImDrawData rasterized at 720p and 1080p.
+PASS: Every category navigated using queued controller directions without changing settings; Right enters the panel; A activates/restores the existing vehicle checkbox.
+PASS: Original labels, options, tooltips, warnings and explanatory strings retained.
+PASS: All combo/slider signatures and ranges retained.
+PASS: Saved-key list, Save/LoadSettings, profiles, pause entry/exit and complete Frame dispatcher are byte-for-byte unchanged.
+PASS: Nine profile/pause/resource/density/game-control source files match the inherited source manifest.
+Runtime services, pause acknowledgment and shown values in these native previews are fixtures. These are UI previews, not in-game or device screenshots.
+
+ANDROID SETTINGS PRESERVATION
+Independent comparison of SettingsActivity against the recovered thor2 source retained all 10 choice labels, cvar keys and ordered option lists; all 5 toggle labels/keys/defaults; all 3 preset labels and index mapping; all 5 original explanatory paragraphs; resource-guard default; named profiles; and the vehicle-30-fps coupling.
+No Forza setting names, game art or branding were imported. Background and icon are custom GTA V-related interface illustrations. They are not extracted game assets.
+
+STORAGE MAINTENANCE
+PASS: 115 assertions using real temporary files and symlinks.
+Coverage: exact cleanup targets, protected-data isolation, link roots/ancestors/cycles, traversal rejection, interruption/cancellation, usage accounting and no symlink traversal.
+Shader cleanup is restricted to <game-folder>/shader_cache and <game-folder>/spirv.
+Leftover-build cleanup is restricted to <private-files>/build after the current game library passes full receipt/hash checks.
+Both maintenance actions retain launch/setup reservation and inactivity checks.
+Existing Install-ISO cleanup, two-session evidence, story confirmation, fresh installed-data/source verification and final deletion confirmation are unchanged.
+Play ISO access remains read-only; there is no in-app Play-ISO deletion action.
+Original source ISOs are not runtime inputs after successful extraction. The engine opens installed data/game, data/update, data/user and the private libgtav_game.so. Resume can rebuild from intact installed executable/update inputs without re-opening either original ISO. This is source-path evidence, not a hardware rebuild test.
+
+PERMISSIONS / SCOPE
+Declared: android.permission.FOREGROUND_SERVICE
+Declared: android.permission.FOREGROUND_SERVICE_DATA_SYNC
+Declared: android.permission.POST_NOTIFICATIONS
+Declared: android.permission.VIBRATE
+Declared: android.permission.WAKE_LOCK
+No INTERNET, network-state, broad storage, media, overlay, root, ADB, administrator or accessibility permission added.
+The ownership question remains the first gate before setup/settings for a new user.
+Game assets, original executables and the user-generated game library are not included in the APK. A full retail-byte taint comparison was not performed because no retail game corpus was supplied.
+
+UNVERIFIED
+No physical AYN Thor or Android device execution.
+No user Install ISO, Play ISO, TU27 or save was available for end-to-end installation, gameplay or rendering validation.
+No gameplay FPS, 1% low frame times, RAM-budget, CPU/GPU-temperature, thermal behavior or custom-driver hardware benchmark.
+RB+B pause/resume implementation is preserved and host UI navigation is checked; its live game behavior was not revalidated on hardware.
+Previous thor2 ARM64 compiler/linker/Bionic smoke evidence is kept only under verification/historical-thor2 in the source archive. It is not represented as a fresh thor3 gameplay test.
+
+REPRODUCTION / EVIDENCE
+Full build metadata and current source manifest accompany the source archive.
+Storage: sh tests/run_storage_maintenance_test.sh
+Android UI: tests/android/ThorUiRenderTest.java and tools/thor/run_ui_render.py.
+Native UI: tests/native_menu_preview.cpp, tests/verify_native_menu_preservation.py, docs/THOR3_NATIVE_UI.md.
+Permissions, resources and APK signature are also inspectable using the Android SDK tools.
+
+RAW NATIVE UI TRANSCRIPT
+Native settings visual/navigation checks — 2026-11-28 UTC
+Scope: actual menu.cpp and ImGui on host, with mocked runtime/pause. No Android device or game execution.
+
+$ g++ -std=c++20 -O1 -Itests/native_menu_preview_stubs -Irexglue-sdk/thirdparty/imgui tests/native_menu_preview.cpp rexglue-sdk/thirdparty/imgui/imgui.cpp rexglue-sdk/thirdparty/imgui/imgui_draw.cpp rexglue-sdk/thirdparty/imgui/imgui_tables.cpp rexglue-sdk/thirdparty/imgui/imgui_widgets.cpp -o /tmp/thor3-native-menu-preview
+exit_code=0
+
+$ python3 tests/verify_native_menu_preservation.py /tmp/thor3-menu-before.cpp .
+PASS: every original native menu string remains, including labels, choices, help, warnings and notices.
+PASS: all original combo/slider call signatures and ranges are unchanged (including duplicated phone layout calls).
+PASS: settings-key list, persistence, presets, pause entry/exit and whole per-frame dispatch are byte-for-byte unchanged.
+PASS: all existing control bodies/effects are unchanged apart from presentation-only Checkbox wrapper calls.
+PASS: inherited manifest hashes match all nine profile/pause/resource/density/game-control implementation files.
+Baseline menu SHA-256: 9475c4864c38bfad37a76d1054155419570b76330fb1e2ec578601da2660a89b
+Current menu SHA-256: ed5631c9bc95510dcca2447c49b088ad22b6f9e64bcf2877a73d890f0eeaed02
+Scope: source-preservation checks only; no game or device execution.
+exit_code=0
+
+$ /tmp/thor3-native-menu-preview 1280 720 0 /tmp/native-settings-720p.ppm
+PASS: actual native menu/ImGui category navigation at 1280x720; no setting changes during rail navigation; right-panel controller activation preserves existing cvar effects; font atlas 512x1024. Runtime and pause are mocked: this is UI validation, not gameplay.
+exit_code=0
+
+$ /tmp/thor3-native-menu-preview 1280 720 2 /tmp/native-advanced-720p.ppm
+PASS: actual native menu/ImGui category navigation at 1280x720; no setting changes during rail navigation; right-panel controller activation preserves existing cvar effects; font atlas 512x1024. Runtime and pause are mocked: this is UI validation, not gameplay.
+exit_code=0
+
+$ /tmp/thor3-native-menu-preview 1280 720 4 /tmp/native-textures-720p.ppm
+PASS: actual native menu/ImGui category navigation at 1280x720; no setting changes during rail navigation; right-panel controller activation preserves existing cvar effects; font atlas 512x1024. Runtime and pause are mocked: this is UI validation, not gameplay.
+exit_code=0
+
+$ /tmp/thor3-native-menu-preview 1920 1080 2 /tmp/native-advanced-1080p-touch.ppm touch
+PASS: actual native menu/ImGui category navigation at 1920x1080; no setting changes during rail navigation; right-panel controller activation preserves existing cvar effects; font atlas 1024x1024. Runtime and pause are mocked: this is UI validation, not gameplay.
+exit_code=0
+
+RAW STORAGE TEST TRANSCRIPT
+warning: [options] system modules path not set in conjunction with -source 17
+1 warning
+PASS: 115 storage-maintenance assertions using real files and symbolic links.
+Scope: exact cleanup targets, protected-file isolation, interrupted cleanup, usage accounting and no symlink traversal; no Android UI/device execution.
+

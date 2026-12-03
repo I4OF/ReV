@@ -1,0 +1,173 @@
+{
+  "apk_sha256": "6b873b046a1305301b3cd1d4a7dd953d5dfcf647862a3dfa2735906420a805b6",
+  "upstream_release": "v0.5.0-android",
+  "package": "dev.thor.gtav",
+  "version_code": 5003,
+  "version_name": "0.5.0-thor3",
+  "upstream_apk_sha256": "0856e2fc8cfebc610b1af0ed52d3f3f9fe7ce3180ee8184de58cb6b7adfbe615",
+  "sdk_mode": "authenticated original SDK",
+  "rebuilt_sdk_hashes": {},
+  "native_build_receipt_sha256": "256d5eb4dac7afd46c8dec63e3e40834541ad9f3f9d8b32856ec64d5ee102b1e",
+  "min_sdk": 30,
+  "target_sdk": 34,
+  "java_compiler": "jdk.compiler javac module, source/target 17",
+  "manifest_sha256": "924f3872a7fae363daa53030d76cc8ad083d4809a1bcfb9506ec98bf793c015f",
+  "java_source_files": {
+    "tools/android/app/java/com/gtavrecomp/app/BuildService.java": "0e36a8047a5e77f4897f815bd483a69f9c3a4481e509df213f6748e7be622640",
+    "tools/android/app/java/com/gtavrecomp/app/DiagnosticsActivity.java": "c5949675703da66cf1f6ec9323afc38989ab554dab8c9840ab340e92d973fe20",
+    "tools/android/app/java/com/gtavrecomp/app/DriverActivity.java": "c2aef5b49d704cb2dadd7621d2a031efcda910dbe71a5f6b56dc3b0c533c0b08",
+    "tools/android/app/java/com/gtavrecomp/app/DriverArchiveInspector.java": "a142c4743d9d6880b8d28fd2000439101563e567fa293fd0589d979d237b4d5f",
+    "tools/android/app/java/com/gtavrecomp/app/GameActivity.java": "5e83ed7a060e7b6d4a84729119980d60c901d1f97bf2695af0b58c6a6e5b7c9a",
+    "tools/android/app/java/com/gtavrecomp/app/GameSettings.java": "4357f06caf49f7c9883f681fc5f31213f4eb0578f7882cba4441dafb4b29b64b",
+    "tools/android/app/java/com/gtavrecomp/app/GpuDriverManager.java": "887929e667f2b8e5ec2f67826d32ec13fa83a3c3796b621239b8af5c985992e5",
+    "tools/android/app/java/com/gtavrecomp/app/InstallJob.java": "8e42635786e6fc318fce4487930e1197575bfbd69d0c6fc8de120ecad9c3da47",
+    "tools/android/app/java/com/gtavrecomp/app/LaunchStatus.java": "5785f73a4fc471ca8bd39732abbdeac188d012910a997db56d4573089899b368",
+    "tools/android/app/java/com/gtavrecomp/app/MenuActivity.java": "f8dba5ebbc8ac0358d9a004f4968262c187f560377fafa502ee5eab846102aee",
+    "tools/android/app/java/com/gtavrecomp/app/RuntimeEvidence.java": "281a119c09bd18cb579210c273549f4c6d534c2c0d96491272d9278f8dbeacba",
+    "tools/android/app/java/com/gtavrecomp/app/SettingsActivity.java": "e1e7bde64c4269a64fbb815432862e0877b915893665a4a88184e02fc2b71a48",
+    "tools/android/app/java/com/gtavrecomp/app/SetupActivity.java": "05e242ff89e60bbe74457f8f3488dd7dfb061892e807cf0ee193537e39d4d3d4",
+    "tools/android/app/java/com/gtavrecomp/app/ShaderCaches.java": "edcb231cb8e55fc68a11c66dbbbd787f1277a17c95ebb5fb2ee6bc65602cc0bc",
+    "tools/android/app/java/com/gtavrecomp/app/StorageActivity.java": "b8434f55c2a35eb3e39ee646cf0286f8c0ae30d685bf66193b01fe32410dd783",
+    "tools/android/app/java/com/gtavrecomp/app/StorageMaintenance.java": "2fc560c1d722ba9016c8830f11aa564e5df1a7e4db65ba090cb38e7e517ea99d",
+    "tools/android/app/java/com/gtavrecomp/app/StoragePaths.java": "c921769f6b0f031dcce149df2cf95577dbd807ec02acb34fedd62afd48025e70",
+    "tools/android/app/java/com/gtavrecomp/app/ThorActivity.java": "0f044fba2183512acdeafb443092758705e4d654cc87c5dc0205be8bb07c684b",
+    "tools/android/app/java/com/gtavrecomp/app/Ui.java": "0b2ee40cd31610b4b91532a576bad14a4f2cd725101d5c1783d2c33d73564356",
+    "rexglue-sdk/thirdparty/sdl3/android-project/app/src/main/java/org/libsdl/app/HIDDevice.java": "afdeaf583f051583eff5cc9dcbfb983e3e8923e66d1130ff3e30c21afc8f87f1",
+    "rexglue-sdk/thirdparty/sdl3/android-project/app/src/main/java/org/libsdl/app/HIDDeviceBLESteamController.java": "fef49fde92e72c8d849a8c6a5cad4d4b4bf9e8e747ec504ac310e461f7aa0179",
+    "rexglue-sdk/thirdparty/sdl3/android-project/app/src/main/java/org/libsdl/app/HIDDeviceManager.java": "32bfca75a88f4b8939dbee3e3f697a3c9c580489b762a24b8c404092eee28422",
+    "rexglue-sdk/thirdparty/sdl3/android-project/app/src/main/java/org/libsdl/app/HIDDeviceUSB.java": "45a1ecd525bd700adbfe529737fe95cce4b449730fc80fcee7bfebe56200550c",
+    "rexglue-sdk/thirdparty/sdl3/android-project/app/src/main/java/org/libsdl/app/SDL.java": "49d13bd76b65b40bc13b8f4ff1333ecf9fc5473a57bb2d216e2a60dc2e5973a4",
+    "rexglue-sdk/thirdparty/sdl3/android-project/app/src/main/java/org/libsdl/app/SDLActivity.java": "93595f176fedc6a87146545510bc3163efd5a7177df1f2c91f2882890048effe",
+    "rexglue-sdk/thirdparty/sdl3/android-project/app/src/main/java/org/libsdl/app/SDLAudioManager.java": "129990250d389bc6550c1a27a81ee9a4cc32a4d6e9080f2fe466480988f214eb",
+    "rexglue-sdk/thirdparty/sdl3/android-project/app/src/main/java/org/libsdl/app/SDLControllerManager.java": "b8fc0195d11f64ef6123418446de098cac02dacec2601c7be214ccf4e43e3811",
+    "rexglue-sdk/thirdparty/sdl3/android-project/app/src/main/java/org/libsdl/app/SDLDummyEdit.java": "fb777fa4b4cce4d328229014acf156c2c2f47445dacccd5f74f876a64cdf502b",
+    "rexglue-sdk/thirdparty/sdl3/android-project/app/src/main/java/org/libsdl/app/SDLInputConnection.java": "7079f65944ce0f6e8e3ca0293fc79c1e4e050f3b4290c39990723e3a0e40bc9b",
+    "rexglue-sdk/thirdparty/sdl3/android-project/app/src/main/java/org/libsdl/app/SDLSurface.java": "01bc47885f4ef7ea7f53636e6be9300306770d879605fb140c30bed030dbd5bb"
+  },
+  "app_resource_files": {
+    "drawable-nodpi/ic_launcher_foreground.png": "7a25e64bf49fd4b284a70de5aa819301f512685e0bb2ed6dc5aab1ec4665dd49",
+    "drawable-nodpi/ic_launcher_monochrome.png": "6ae45d82353714a79f8906f7ac8d0095edd84e68df472d2b3cad59704152b768",
+    "drawable-nodpi/los_santos_backdrop.webp": "b5a9c9418a7efd16f34d748c9a60e6c27ceca64a21946f7262f84385b06d4b3a",
+    "mipmap-anydpi-v26/ic_launcher.xml": "32715ff646f6b9fef7c321138e4a14556c4a1f98a87b06070b56f41643dad718",
+    "mipmap-anydpi-v26/ic_launcher_round.xml": "32715ff646f6b9fef7c321138e4a14556c4a1f98a87b06070b56f41643dad718",
+    "mipmap-anydpi-v33/ic_launcher.xml": "bbaf996b7b1356da55819d20c1920c34e20b1288fe7cec441aefeda5ea53d24a",
+    "mipmap-anydpi-v33/ic_launcher_round.xml": "bbaf996b7b1356da55819d20c1920c34e20b1288fe7cec441aefeda5ea53d24a",
+    "mipmap-hdpi/ic_launcher.png": "abc6ca46a282cca169c891d24240424cb7b3f612141ad44c5046c2a2bc2c94c3",
+    "mipmap-hdpi/ic_launcher_round.png": "abc6ca46a282cca169c891d24240424cb7b3f612141ad44c5046c2a2bc2c94c3",
+    "mipmap-mdpi/ic_launcher.png": "cafb129dac2aedd76d8d5d8f09d2be2317dc302d176a55d915a6f2a1ad0ecef0",
+    "mipmap-mdpi/ic_launcher_round.png": "cafb129dac2aedd76d8d5d8f09d2be2317dc302d176a55d915a6f2a1ad0ecef0",
+    "mipmap-xhdpi/ic_launcher.png": "f54e48f42ade398c2bce63261799424322cd63e3641485b83ebf945e62d6ae00",
+    "mipmap-xhdpi/ic_launcher_round.png": "f54e48f42ade398c2bce63261799424322cd63e3641485b83ebf945e62d6ae00",
+    "mipmap-xxhdpi/ic_launcher.png": "77077b7892a64feb29c21236af7456c0fb5940c5d0821bc6ede5b8c3a407c18c",
+    "mipmap-xxhdpi/ic_launcher_round.png": "77077b7892a64feb29c21236af7456c0fb5940c5d0821bc6ede5b8c3a407c18c",
+    "mipmap-xxxhdpi/ic_launcher.png": "c47b407c1fc9745c6930dcf62e58760a74a2d4acf5c7de832ee248a0c70d1344",
+    "mipmap-xxxhdpi/ic_launcher_round.png": "c47b407c1fc9745c6930dcf62e58760a74a2d4acf5c7de832ee248a0c70d1344",
+    "values/launcher_icon.xml": "50145c6e6060b2589be8489adb19db5ee24676fa967734177543b90b96f18431",
+    "values/styles.xml": "37c81e97c4cb386dbb295013d6985cfcd7caba8c48c649857058e86c9d2d608b"
+  },
+  "third_party_license_files": 88,
+  "permissions": [
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.VIBRATE",
+    "android.permission.WAKE_LOCK"
+  ],
+  "native_libraries": {
+    "libc++_shared.so": {
+      "sha256": "7d32ac342ef0c04bd0ecb6215eb6af4de9932ff726a04294fb9d8534297bf9b3",
+      "source_rebuilt": false,
+      "origin": "authenticated upstream APK"
+    },
+    "libclang_exe.so": {
+      "sha256": "b4d401386804d7ab979b6d18748381be74208dcf6518e9faaefd28e2758d5224",
+      "source_rebuilt": false,
+      "origin": "authenticated upstream APK"
+    },
+    "libdxc_exe.so": {
+      "sha256": "f072f8c3ce4587bd974db91822146d50dc2acb23f90c23489306f43d24510569",
+      "source_rebuilt": false,
+      "origin": "authenticated upstream APK"
+    },
+    "libdxcompiler.so": {
+      "sha256": "4f4a46d641c59b009006d55b5570bb89d0207bf95994ae468b2dc9232f8273b6",
+      "source_rebuilt": false,
+      "origin": "authenticated upstream APK"
+    },
+    "libfile_redirect_hook.so": {
+      "sha256": "d93d9cc230118cc827337542570f6b38277616975f67d7608a6d7d13e83e6db1",
+      "source_rebuilt": true,
+      "origin": "fork native build"
+    },
+    "libgsl_alloc_hook.so": {
+      "sha256": "acf074a328c54b71d033b15d461e3691d49bb53fd1eed2441835a8cf2b4d9c68",
+      "source_rebuilt": true,
+      "origin": "fork native build"
+    },
+    "libgtav_driver.so": {
+      "sha256": "bbe060c0568e3d7ac0c62d9272e437278b9b87e1885926bfe774e8c7c8f2a844",
+      "source_rebuilt": true,
+      "origin": "fork native build"
+    },
+    "libgtav_fast.so": {
+      "sha256": "c905583674a30202fa099ba620e0dd6bb493132c18afcea9aaf270472aa9577c",
+      "source_rebuilt": true,
+      "origin": "fork native build"
+    },
+    "libgtav_setup.so": {
+      "sha256": "00927d2c3d3a1299f41428b39cf2e3e380eb646cbb6f3a6d4c5384a59b01f613",
+      "source_rebuilt": true,
+      "origin": "fork native build"
+    },
+    "libhook_impl.so": {
+      "sha256": "26ca8df55334a0155b1c04dea4b32e371e97a8f900b5a371db85d8cab86e02f6",
+      "source_rebuilt": true,
+      "origin": "fork native build"
+    },
+    "liblld_exe.so": {
+      "sha256": "f83d2a2d7d421ba44487928c7b62340b28c6e9b99b02af6c943b51d94854cc39",
+      "source_rebuilt": false,
+      "origin": "authenticated upstream APK"
+    },
+    "libmain.so": {
+      "sha256": "c6d45bc687a891cf54389bdfbf9a6827288a5ee733541a830a2fc2859099e53d",
+      "source_rebuilt": true,
+      "origin": "fork native build"
+    },
+    "libmain_hook.so": {
+      "sha256": "f03da40738bc502c0446f0588932426495abf24de60194121c4372111abd6203",
+      "source_rebuilt": true,
+      "origin": "fork native build"
+    },
+    "librexglue_exe.so": {
+      "sha256": "b239c668b94749b9dfd88b63b65ee46976a9a2f506a1e737425d074ed4cb81ab",
+      "source_rebuilt": false,
+      "origin": "authenticated upstream APK"
+    },
+    "librexgpu-xenos.so": {
+      "sha256": "5a8d4f433ae3702d096d36e1a71d491a0576c0fe02ad2d1a7aed5f28b84a81d5",
+      "source_rebuilt": false,
+      "origin": "authenticated upstream APK"
+    },
+    "librexruntime.so": {
+      "sha256": "46455e29f88250471fe8610ac6dbb5386edf71555757af812a7a2f23d2b19612",
+      "source_rebuilt": false,
+      "origin": "authenticated upstream APK"
+    },
+    "libxenosrecomp_exe.so": {
+      "sha256": "e6d7f4e3e0d0a27060a6e92bfeec2b78625e7a6d92cfee2f998588df9f44bd46",
+      "source_rebuilt": false,
+      "origin": "authenticated upstream APK"
+    }
+  },
+  "game_library_included": false,
+  "gameplay_tested": false,
+  "package_checks": [
+    "Java compilation",
+    "Android resource compilation/linking",
+    "ARM64 ELF dependency/symbol closure",
+    "Game import codegen partition coverage",
+    "APK v3 signature",
+    "16 KiB ZIP alignment"
+  ]
+}

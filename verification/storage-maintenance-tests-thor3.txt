@@ -1,0 +1,7 @@
+Fresh storage maintenance verification — 28 November 2026
+Command from source root: sh tests/run_storage_maintenance_test.sh
+
+warning: [options] system modules path not set in conjunction with -source 17
+1 warning
+PASS: 115 storage-maintenance assertions using real files and symbolic links.
+Scope: exact cleanup targets, protected-file isolation, interrupted cleanup, usage accounting and no symlink traversal; no Android UI/device execution.
