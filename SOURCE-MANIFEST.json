@@ -1,0 +1,2101 @@
+{
+  "upstream_tag": "v0.5.0-android",
+  "upstream_revision": "0b0850623c7f24cefd6081a18d1df3996ee167cf",
+  "original_apk_sha256": "0856e2fc8cfebc610b1af0ed52d3f3f9fe7ce3180ee8184de58cb6b7adfbe615",
+  "current_release": {
+    "file": "Thor-GTAV-Native-0.5.0-thor3.apk",
+    "sha256": "6b873b046a1305301b3cd1d4a7dd953d5dfcf647862a3dfa2735906420a805b6",
+    "bytes": 181653541,
+    "version_code": 5003,
+    "version_name": "0.5.0-thor3",
+    "build_metadata_sha256": "89565cdb9e9fc0b1e0850e127bac5a3e8e4fa0ca675193bcbe18d0fad4f6a3d9"
+  },
+  "current_verification": [
+    {
+      "path": "verification/test-results.txt",
+      "sha256": "0e8d959bee501d106b7ca33916a5147b62ce188477c5d8ffea7daac90ef566c6"
+    },
+    {
+      "path": "verification/Thor-GTAV-Native-0.5.0-thor3.build.json",
+      "sha256": "89565cdb9e9fc0b1e0850e127bac5a3e8e4fa0ca675193bcbe18d0fad4f6a3d9"
+    },
+    {
+      "path": "verification/final-apk-checks-thor3.json",
+      "sha256": "617b0b8911d67d84febcecf693186f68ec43a4bf45518af94de41373b4464ff8"
+    },
+    {
+      "path": "verification/ui-render-checks-thor3.txt",
+      "sha256": "5a1345c8336c7b134e66d692c9ab0fb0522f0ab2c62173efee244488534533fe"
+    },
+    {
+      "path": "verification/ui-render-provenance-thor3.json",
+      "sha256": "e8884b1473bf278ad194e19034bd0bb0eb69b29ca2286eef80c1d81048321c40"
+    },
+    {
+      "path": "verification/native-menu-tests.txt",
+      "sha256": "10eb2419d135f7476524f4e7437bb46de9403a69c52e55d19aca9ebf24359ccc"
+    },
+    {
+      "path": "verification/storage-maintenance-tests-thor3.txt",
+      "sha256": "bedf3cb51edbfc19f2bad19d2d2e0b4417a221a4ac4ec8bf6f021abd48f22cdd"
+    },
+    {
+      "path": "verification/ui-render-focus-investigation-thor3.txt",
+      "sha256": "e2d6b51c0564559aa1ef2cd6d622a89d96386ad30b12279f64cc5c0c5eb523bc"
+    },
+    {
+      "path": "verification/native-build-receipt-thor3.json",
+      "sha256": "256d5eb4dac7afd46c8dec63e3e40834541ad9f3f9d8b32856ec64d5ee102b1e"
+    }
+  ],
+  "fork_source_files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "c3e673854a117cbb55920f8a5a53ec1b70dbeb93c8738f4db086dea684b822e7",
+      "bytes": 459
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "sha256": "b57e69949b039786299ce7d34fef4e168b7a5fbbe015c4872de907a5ba25c40d",
+      "bytes": 1664
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "sha256": "13064e7bea658e01e718b414fbb7b3b244f36411fe25ee2055c151f7b534547a",
+      "bytes": 27
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "310b6759f25c543a838bdcb7ea56567ad223b99fa6d52ab3d218c9728033860d",
+      "bytes": 465
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149
+    },
+    {
+      "path": "NEXT_SESSION_PLAN.md",
+      "sha256": "e1f3ffff8df5a7f5fe07b4f845b2d707c12bd0977d3dbf1566f4ff0286e415b5",
+      "bytes": 18498
+    },
+    {
+      "path": "README.md",
+      "sha256": "914ea239d08e8dc6446ae2dd977ba710ce7788688248fa89bd63175b32d99d0d",
+      "bytes": 20163
+    },
+    {
+      "path": "SOURCE-THOR.txt",
+      "sha256": "809c94db6d3970d573e9c8f505235fab39c24d98afd909101de9684472e006f9",
+      "bytes": 7042
+    },
+    {
+      "path": "audio_capture.cmd",
+      "sha256": "9bab7c7beebcd24d00850daad8d9d5678daea3eaab1713ccfbd5a2d6941f6733",
+      "bytes": 424
+    },
+    {
+      "path": "audio_capture.sh",
+      "sha256": "b6bc553b9a19d41f78ed0d571d99b5cb5c59e51186a514866691dc3300ab3b6b",
+      "bytes": 413
+    },
+    {
+      "path": "build.cmd",
+      "sha256": "8cd9468c64ba7a0c0af9d2b400d087822570cb10b8f4b988281e2aa0599e95c2",
+      "bytes": 1441
+    },
+    {
+      "path": "build_launcher.cmd",
+      "sha256": "7275cd5f7d8f9f7ad3723e3907402aa764a45ceeec9d43bdc731f623ce0ef535",
+      "bytes": 614
+    },
+    {
+      "path": "build_release_exe.cmd",
+      "sha256": "8b3160e928ce4d788e2e6cd5b50c23c532025bfdb588a3a2f6d27a2da77e812f",
+      "bytes": 1185
+    },
+    {
+      "path": "build_sdk.cmd",
+      "sha256": "1cb3d9b82492b008d7b42a1f42911862852cca96f11c354c35ced0afce7d3824",
+      "bytes": 876
+    },
+    {
+      "path": "build_xr.cmd",
+      "sha256": "000c919e76a1a10e3ecedae4f7a2d148d52b0a54ce7f2c2ce8822e48154581ce",
+      "bytes": 609
+    },
+    {
+      "path": "codegen.cmd",
+      "sha256": "1667e08c9849986c4dfeb49995387a90e3a2ae77589bbfbe1d4cf02e86858e95",
+      "bytes": 276
+    },
+    {
+      "path": "derive_gaps.toml",
+      "sha256": "a64a1451d3d560c9ad339daac061ccbd32fe474f1196cf02abee73c73b2023f0",
+      "bytes": 1287
+    },
+    {
+      "path": "derive_ptr.toml",
+      "sha256": "3194758dd80f90eb1f127683469d25d95b3550b2b9a7310f7a1f2fa162b8a71a",
+      "bytes": 27003
+    },
+    {
+      "path": "docs/ANDROID_STATUS.md",
+      "sha256": "b51b2023674d8b5a9d2934f490e716f3fdd285b54011b21758a3ddefb4d5349c",
+      "bytes": 51928
+    },
+    {
+      "path": "docs/ARM64_NOTES_FOR_ANDROID.md",
+      "sha256": "54f987fef92ec265be0f2279d38c05ad118200d313b6cb67b64504f803d8a9cd",
+      "bytes": 11921
+    },
+    {
+      "path": "docs/CUTSCENE_AUDIO_2026-11-04.md",
+      "sha256": "f64fd91e5fbb1287f4794968e15dc65e2dff8e272ca8d0982c43a63178de64c0",
+      "bytes": 7999
+    },
+    {
+      "path": "docs/HANDOFF_ANDROID_PC_BUILD.md",
+      "sha256": "34d52681710a7e27c46784a0523b7b9b5809d289bbee69c8dca1876db1b20b92",
+      "bytes": 12228
+    },
+    {
+      "path": "docs/HANDOFF_ANDROID_PERF_2026-11-22.md",
+      "sha256": "b9232754a38a519de19704c6708dea02a3ce95242df9bd04367df189966dedef",
+      "bytes": 9690
+    },
+    {
+      "path": "docs/HANDOFF_LINUX_2026-10-27.md",
+      "sha256": "37092c23b9fe85968ec7335db9b298107097f07a16e90f37b00f4fc6e9715080",
+      "bytes": 15268
+    },
+    {
+      "path": "docs/HANDOFF_MAC_2026-10-29.md",
+      "sha256": "c8323339c909e4d8b75cbead2dbf6e77220080332679eea5029c80c1e8fe75a8",
+      "bytes": 14802
+    },
+    {
+      "path": "docs/HANDOFF_MAC_2026-10-30_openworld.md",
+      "sha256": "b4241734b1c524268dc24699ec1073f641e03261c4cadec159d9fe35089f3abd",
+      "bytes": 4573
+    },
+    {
+      "path": "docs/HANDOFF_MAC_2026-10-30_sky.md",
+      "sha256": "3878d3fdd76c5627085196f6db0df217b891115dc418e1b29fdbd13f129b040d",
+      "bytes": 3437
+    },
+    {
+      "path": "docs/HANDOFF_MAC_2026-11-23.md",
+      "sha256": "3c1cd5ef0bd20e0b06aa10d8a51c1882d54ef9fcf87ba5335ad2a378bdc5ca1a",
+      "bytes": 12347
+    },
+    {
+      "path": "docs/HANDOFF_MAC_WINDOWS_2026-11-11.md",
+      "sha256": "8887e07d5e0147ad250a0522617c6330530565f03a1c33e8ede1c950deeac6cf",
+      "bytes": 6574
+    },
+    {
+      "path": "docs/HANDOFF_MT_RENDERER_2026-11-22.md",
+      "sha256": "ebd34e76c0d47737bb65c08b66c0e495874190d5f35e23be5c6b1c0500d8b7c4",
+      "bytes": 14869
+    },
+    {
+      "path": "docs/HANDOFF_WINDOWS_MAC.md",
+      "sha256": "cf6de170fa07ae0dcf91756a36585a3a511f1c48214d29dcc3cc82577c3565ab",
+      "bytes": 10382
+    },
+    {
+      "path": "docs/HANDOFF_WINDOWS_MAC_2026-10-29.md",
+      "sha256": "d18ac03d464acbc1ef37ac5b90a0ee862671e7b97e34261b2789bd6c81f21800",
+      "bytes": 7475
+    },
+    {
+      "path": "docs/HANDOFF_WINDOWS_PHONES.md",
+      "sha256": "e2da4a46a8ccf84470056dfbb269c9c9238ff13d3a226621703bb8b14bbc044b",
+      "bytes": 6104
+    },
+    {
+      "path": "docs/IOS_PORT.md",
+      "sha256": "34035d7bdce1f2e299182ade3532f532a6778a8ddc3b135e3b9e67e6bf264454",
+      "bytes": 15191
+    },
+    {
+      "path": "docs/LINUX_PERF_2026-11-12.md",
+      "sha256": "4f8b4d688f07c910e7cf07037a327e700f15c6be2c17e4821e420d481eea2d56",
+      "bytes": 31038
+    },
+    {
+      "path": "docs/MAC_THEN_ANDROID_PLAN.md",
+      "sha256": "ce393f4a390252fb6b513f5e2c527b573c36999acf4f146df0acf8125d1df5bf",
+      "bytes": 10255
+    },
+    {
+      "path": "docs/NEXT_SESSION_2026-10-28.md",
+      "sha256": "5b3a6ec9506d36b7e2e9c92da5491fff41266ac64aad1380fa1896ea65dec358",
+      "bytes": 5219
+    },
+    {
+      "path": "docs/NEXT_SESSION_2026-10-29.md",
+      "sha256": "76796001db4fa99664890b39219b1e1fa7946e8be22e61249ee17993bbc64552",
+      "bytes": 17663
+    },
+    {
+      "path": "docs/NEXT_SESSION_ANDROID.md",
+      "sha256": "c8bd425f9ce90c37e5280fec97efcf53238a4a14291e7bb5810e9e194e78a1c5",
+      "bytes": 3568
+    },
+    {
+      "path": "docs/RELEASE_CLEANROOM.md",
+      "sha256": "5360b4e8efc5bf17acc79e302f4d26666555455680281e24a304f36d06d8f5b0",
+      "bytes": 22326
+    },
+    {
+      "path": "docs/RELEASE_NOTES_v0.4.0.md",
+      "sha256": "3768c191886e59f6ac0d9c0776a6df654bdf1fb7bbe9c35d9c46e4feb1f298e5",
+      "bytes": 2761
+    },
+    {
+      "path": "docs/RELEASE_NOTES_v0.5.0-android.md",
+      "sha256": "96f14442060bd5fed04d9a20920bfd5c5225850b5c8cea2484b4dd655d034b43",
+      "bytes": 6571
+    },
+    {
+      "path": "docs/RELEASE_NOTES_v0.5.0.md",
+      "sha256": "16c80d2509ac560f47ff24bb6c7e0caeacae40262508d7d50fa86b4980e91ab0",
+      "bytes": 4191
+    },
+    {
+      "path": "docs/RELEASE_v0.3.0.md",
+      "sha256": "d39038c788f7285b0aaaa53533d984389f2e4be88f1b210e0d912794710e667e",
+      "bytes": 6930
+    },
+    {
+      "path": "docs/RELEASE_v0.4.0.md",
+      "sha256": "81add74b34cbcda8fb9873e6f10839a4e2df0a2ce7c2c3c6e4358da62a8d9748",
+      "bytes": 4371
+    },
+    {
+      "path": "docs/RELEASE_v0.5.0.md",
+      "sha256": "823f3a89f1622b81b40d8573a1db116b5e4098a9dba6af02bd1c9c5f090a92ec",
+      "bytes": 9097
+    },
+    {
+      "path": "docs/THOR2_CHANGES.md",
+      "sha256": "23340c71914650242c8b341248d3785f86c0131fe584f77da965a29cf7e9c059",
+      "bytes": 5289
+    },
+    {
+      "path": "docs/THOR3_NATIVE_UI.md",
+      "sha256": "933988e520fe868ad1f8d397ccc205d11d9ad75389765dc3491f58f0c70ef411",
+      "bytes": 5709
+    },
+    {
+      "path": "docs/THOR_NATIVE_IMPLEMENTATION.md",
+      "sha256": "cbfc8e2866aabafab3149c7046a9eeece67031512dd7d59f4ec145abd3426f04",
+      "bytes": 15691
+    },
+    {
+      "path": "docs/THOR_NATIVE_LAUNCH_AUDIT.md",
+      "sha256": "27f3e92726bcaac291ff719bb010aa6aadf9cb73537323da3064a3ea24659e57",
+      "bytes": 9681
+    },
+    {
+      "path": "docs/THOR_STORAGE_GUIDE.md",
+      "sha256": "1208bd730ad4c83eeae2f3e8cdd84b671d67473a4f98cdbbd8aa4cad128c4e7e",
+      "bytes": 9300
+    },
+    {
+      "path": "docs/THOR_USER_GUIDE.md",
+      "sha256": "a2bb5fe4258e646c0821f61268ff88b60073f5f8a67f1bea573161e810b66c27",
+      "bytes": 18521
+    },
+    {
+      "path": "docs/TREE_ORBS_INVESTIGATION.md",
+      "sha256": "c86fb22f413656a1cba873de9e4f9c937ff73bd7f156bcd69d0634fbb12d16ea",
+      "bytes": 9288
+    },
+    {
+      "path": "docs/WINDOWS_PERF_2026-10-29.md",
+      "sha256": "8ccf81b2a873b2c233a9790afbadb90c76f27a2c92f2f3e3b07b34d237f1a522",
+      "bytes": 8303
+    },
+    {
+      "path": "docs/d3d_map.md",
+      "sha256": "c24bc42feff55450f7c10b67de445ad16fb92c0406c20d80784fa0dd22fc2ca7",
+      "bytes": 4260
+    },
+    {
+      "path": "ffmpeg-gtav.patch",
+      "sha256": "1dc78904a8fd9b6105e2efb7f3baa7d3b2ee8a661016412f22d99478009ad750",
+      "bytes": 13152
+    },
+    {
+      "path": "gtav/CMakeLists.txt",
+      "sha256": "f447ea9b34aafafe917fd763fe00707ab8e15664b7d99325b211d1a0f11dd22a",
+      "bytes": 30909
+    },
+    {
+      "path": "gtav/CMakePresets.json",
+      "sha256": "a19e562c49085271017ba7e325d10679d108d9feea754da9e0b97a9e66af2398",
+      "bytes": 8070
+    },
+    {
+      "path": "gtav/fs/fs_crt.cpp",
+      "sha256": "5a43ad90e6132cbec49651b7fb813061532820d801188bef73cbb40e59206075",
+      "bytes": 1406
+    },
+    {
+      "path": "gtav/fs/game_dll.cpp",
+      "sha256": "80d74d3b479cbd3bfa3ce673182180cdd9442c7a6358d01b2c7c328fcf03b8a2",
+      "bytes": 369
+    },
+    {
+      "path": "gtav/fs/gprlr_inline.h",
+      "sha256": "0fc6b741f63a20cc6fb013b8c3fbdf3a5e3ab5a20a122d91a0580858122bc8c3",
+      "bytes": 24031
+    },
+    {
+      "path": "gtav/fs/gtav_pch.h",
+      "sha256": "e4a80e3607efd07422183f10187d6221081e8c8ab3ef2e97f377939f3e4ed163",
+      "bytes": 48521
+    },
+    {
+      "path": "gtav/fs/include/malloc.h",
+      "sha256": "35d6b1ab1b3ae76218e8696be80ce40896fe93a9132ef02e0f6c9b3024edd733",
+      "bytes": 250
+    },
+    {
+      "path": "gtav/fs/include/stdlib.h",
+      "sha256": "61af3fd42842e4e92eab5fa487f71d214a2ca8ddb2f4520c4fb979c9954210a4",
+      "bytes": 303
+    },
+    {
+      "path": "gtav/fs/layout_check.h",
+      "sha256": "a0822439bb4d3b9a961e0e0875181b9d8195ba8ce3ed4cac589f34c5a398dcd6",
+      "bytes": 1897
+    },
+    {
+      "path": "gtav/gtav_manifest.base_v9.toml",
+      "sha256": "78535a8de6399ac2f595ce77dc6d7060a7ee3216e6834e588151fb7863986094",
+      "bytes": 7274
+    },
+    {
+      "path": "gtav/gtav_manifest.toml",
+      "sha256": "4844b6c62226811b97038816c35da5213185dfb5a7c1de421efd46f1ed78630a",
+      "bytes": 23118
+    },
+    {
+      "path": "gtav/src/android_gpu_driver.cpp",
+      "sha256": "c998715669f6eb5aba565456deaef1e1bc5b6b7e5a74f2bb48cbb8c572e2a20c",
+      "bytes": 14324
+    },
+    {
+      "path": "gtav/src/android_gpu_driver.h",
+      "sha256": "987781c944d20df8e05fabee14faaf8c88a7cba487f74965604b7825bf8a54c3",
+      "bytes": 663
+    },
+    {
+      "path": "gtav/src/android_main_shim.cpp",
+      "sha256": "6777ab3c79d2178bd36aa6dd8e44faefaad9bc45bfe39faec98f0265e91fab8b",
+      "bytes": 4179
+    },
+    {
+      "path": "gtav/src/android_setup_jni.cpp",
+      "sha256": "92db9b5d64bb65dbf3ef3fdf1abfb5666c325ed17206aa591017155a84f53554",
+      "bytes": 5140
+    },
+    {
+      "path": "gtav/src/android_threads.cpp",
+      "sha256": "45aadce1b55b83c8bf2caf95abe3c94d2ed2f430b550b39753d82b7695cd5c56",
+      "bytes": 17221
+    },
+    {
+      "path": "gtav/src/bug_report.cpp",
+      "sha256": "c597547928bcda6b07560ff6e31cb2b3707ab4af466df0c5125aa3203eca72b2",
+      "bytes": 11406
+    },
+    {
+      "path": "gtav/src/bug_report.h",
+      "sha256": "f90e41793677328f16355ab9d32428e449d13ca1690a1ba705e50601f4d0bcbe",
+      "bytes": 622
+    },
+    {
+      "path": "gtav/src/crash_guards.cpp",
+      "sha256": "09da084b9fc8116174fe7ddd9663bb2947c18b4ca3d70315b5cb7fb94c6b2aeb",
+      "bytes": 1400
+    },
+    {
+      "path": "gtav/src/crash_handler.cpp",
+      "sha256": "210e1acb67b3ccb6b0225344a02e4873a6bcf7db2e1538d8032c11d49648191c",
+      "bytes": 5708
+    },
+    {
+      "path": "gtav/src/cutscene_audio_fix.cpp",
+      "sha256": "c9e81b29210a69ed1757bd39ca2f0e0e2d46bb5bc50f12f8511356d64a302e0b",
+      "bytes": 5325
+    },
+    {
+      "path": "gtav/src/debug_hooks.cpp",
+      "sha256": "e7ec10454901b5b2f3ef9466ddea5a9dbd071f08112ee128955f28cf18c3b5bc",
+      "bytes": 3199
+    },
+    {
+      "path": "gtav/src/frame_limit.cpp",
+      "sha256": "55cf1a1cf05101519ce5286855db886a85024c98c50b260642bf057791892c27",
+      "bytes": 8518
+    },
+    {
+      "path": "gtav/src/game_bridge.cpp",
+      "sha256": "5cd4662a939a70c06ae5c2e37eb011d7a41b1a785b0bdb74347399a3ebb71b46",
+      "bytes": 3666
+    },
+    {
+      "path": "gtav/src/gpu_fence_wait.cpp",
+      "sha256": "cd4d472a41f57f4d583bc677c5694e07b333ee1047efde74d2d48356111c273e",
+      "bytes": 6887
+    },
+    {
+      "path": "gtav/src/gpu_fence_wait.h",
+      "sha256": "62ae9cce7cef913c7138172a24ce8ebe1753a9f34edd16b164a954fa31140733",
+      "bytes": 284
+    },
+    {
+      "path": "gtav/src/gtav_app.h",
+      "sha256": "4ebc889e882daa5ec7d8f4fc1efdd2fc060c9927ae4d5918ef4cad7a5a805388",
+      "bytes": 8852
+    },
+    {
+      "path": "gtav/src/guest_irq_lock.cpp",
+      "sha256": "55b21321f1ef20bd92ead4aec8182ed311e16a724b9dbc66c12ce84a5a2841b5",
+      "bytes": 3210
+    },
+    {
+      "path": "gtav/src/guest_irq_lock.h",
+      "sha256": "75f89c9efaa68dacc30ae509eda3cad316947ee1cb0ebbc830ea2fcfc4b3f274",
+      "bytes": 715
+    },
+    {
+      "path": "gtav/src/ios_setup.h",
+      "sha256": "3b307d288f68f25611e4f76121e1e4710a31e497a1b8ec4a14369c0d1a107eb4",
+      "bytes": 663
+    },
+    {
+      "path": "gtav/src/ios_setup.mm",
+      "sha256": "96d8340d3facc984d1c42ff6436ae3e09f1aff1c8a3cd91879958283432d33c7",
+      "bytes": 18094
+    },
+    {
+      "path": "gtav/src/linux_threads.cpp",
+      "sha256": "6098206db2c043fdf7b4e89c9676d61404ce5561550b8d8e2f92dbc7fb39ebc5",
+      "bytes": 6929
+    },
+    {
+      "path": "gtav/src/linux_threads.h",
+      "sha256": "d48d9b7b6b6a0d348a966a48fc5fcbc35362d0f2a74b6748ac30a3d89ccafcb6",
+      "bytes": 559
+    },
+    {
+      "path": "gtav/src/main.cpp",
+      "sha256": "014e940651e60c735846b0531017a86502a4098dd5a3fcda3c4c2d5775a09788",
+      "bytes": 575
+    },
+    {
+      "path": "gtav/src/native/adreno_shader_fix.cpp",
+      "sha256": "2e19c004ebfc4b2ad66893eca6303348b9e0bb721dfa7b998eabb0e05b010374",
+      "bytes": 23065
+    },
+    {
+      "path": "gtav/src/native/adreno_shader_fix.h",
+      "sha256": "418a07d98a8fc5a4d5ac8cc0ee17164acc2a9c162a1758e39fb3a81190e91c00",
+      "bytes": 1158
+    },
+    {
+      "path": "gtav/src/native/backend.cpp",
+      "sha256": "61f6613b4008a23865093dcd85a5b0288aa545da8ea2b70db21e04b67ae94107",
+      "bytes": 378531
+    },
+    {
+      "path": "gtav/src/native/backend.h",
+      "sha256": "d6c370f7ce3a07b85d4f1ea2a0ba17b62da196b4934d8809558ca4c5bc1d32dc",
+      "bytes": 4271
+    },
+    {
+      "path": "gtav/src/native/byteswap_simd.h",
+      "sha256": "7696bc13b76c5c47ab18df66cca9b1e2837e5b652c409df5db12fc1d6b8dba73",
+      "bytes": 2805
+    },
+    {
+      "path": "gtav/src/native/capture.cpp",
+      "sha256": "39fe980e2d080aea2db69ccc016921931aa5d89cf8e2d22f7542f5a1ef0164d5",
+      "bytes": 63485
+    },
+    {
+      "path": "gtav/src/native/capture.h",
+      "sha256": "a5640fdbe2f6c443a3a9cb030d1c4d7147743d1e384694cc94fd943859788d5b",
+      "bytes": 3723
+    },
+    {
+      "path": "gtav/src/native/controls.cpp",
+      "sha256": "d7328818902aa7295d7b0fef75054357771cfc745e0eda31c2b087aa6bc746db",
+      "bytes": 19847
+    },
+    {
+      "path": "gtav/src/native/controls.h",
+      "sha256": "608195fd0fe61383896619535ecf1a588b211ecf80fba6c726d980c2e2dde4a0",
+      "bytes": 783
+    },
+    {
+      "path": "gtav/src/native/d3d_hooks.cpp",
+      "sha256": "0264fae1fee8c39b6d5bd54ed00afeccef2aee16bf99571e5bd1c4f3444f0631",
+      "bytes": 7546
+    },
+    {
+      "path": "gtav/src/native/d3d_map.h",
+      "sha256": "00f29399a278fc79f64e61b284cdc744de40b1ea31d4d841a09b98b7b7950a72",
+      "bytes": 3583
+    },
+    {
+      "path": "gtav/src/native/d3d_probe.cpp",
+      "sha256": "a224378abe706e228bd7fe40311f27a96e77026999eb7cee4fb3c722ee6fc44e",
+      "bytes": 4872
+    },
+    {
+      "path": "gtav/src/native/d3d_probe_list.inc",
+      "sha256": "17be8ba98f80f6f026868ce2faa8605bc9aa8b65e438e1b07f08181cc29b05f4",
+      "bytes": 76984
+    },
+    {
+      "path": "gtav/src/native/deferred_list.cpp",
+      "sha256": "73500fe398db5e30e878446bd20f2193792b299afd98a7e052caf67327e06fb3",
+      "bytes": 31706
+    },
+    {
+      "path": "gtav/src/native/deferred_list.h",
+      "sha256": "dcb0676258fefe2b531f393e35c6ebea092f546a037ca74cd67faee402870857",
+      "bytes": 11658
+    },
+    {
+      "path": "gtav/src/native/fonts/roboto_medium.h",
+      "sha256": "f8afbc66fce757de2c989a854ef99454f04b98084ca8fc4ef6cbdd766d4acb51",
+      "bytes": 375691
+    },
+    {
+      "path": "gtav/src/native/frame.h",
+      "sha256": "ad8a771e88e1922b9c9a9b957db8b0a8e2bccf7ec4a4e47aed0510965cf03bc6",
+      "bytes": 9266
+    },
+    {
+      "path": "gtav/src/native/menu.cpp",
+      "sha256": "ed5631c9bc95510dcca2447c49b088ad22b6f9e64bcf2877a73d890f0eeaed02",
+      "bytes": 43250
+    },
+    {
+      "path": "gtav/src/native/menu.h",
+      "sha256": "e64d418f62bdeabaef5ed9fa5092dca197560320aa2fed48611ec73187b51384",
+      "bytes": 1974
+    },
+    {
+      "path": "gtav/src/native/menu_style.h",
+      "sha256": "9adf8b998ce352db4dc7ff9c1f0486ae5f9404e33b6ca0286e5adbf55a633c3c",
+      "bytes": 9303
+    },
+    {
+      "path": "gtav/src/native/paths.h",
+      "sha256": "34f6f5d257e538c54e15544589952ff3a034a39ebd3a3b3392643d39aaafe2ed",
+      "bytes": 2722
+    },
+    {
+      "path": "gtav/src/native/renderer.cpp",
+      "sha256": "06ad8808ce655489ffe0e3fb92169bd26a48de157b5d2b72a47102ec2a3979ba",
+      "bytes": 105864
+    },
+    {
+      "path": "gtav/src/native/renderer.h",
+      "sha256": "ecf35d4c2d608d4ad86d42e032ae87234cec19e63c7be4bcbdc05d3606e8777a",
+      "bytes": 1154
+    },
+    {
+      "path": "gtav/src/native/safe_read.h",
+      "sha256": "c73590d9fd1523c1703bd30f75e03aaef781060bc9dc3d570bb59bdc75c12c79",
+      "bytes": 1513
+    },
+    {
+      "path": "gtav/src/native/shader_compiler.cpp",
+      "sha256": "9bbc2eefcd4ebe2e22b4e57371bf9594ea0742c611b4957263ce893f8508a75e",
+      "bytes": 19230
+    },
+    {
+      "path": "gtav/src/native/shader_compiler.h",
+      "sha256": "86c907987c4c829d87b87089aa1c10f2ca9c12683f7c1023a0a9315522fb8685",
+      "bytes": 2043
+    },
+    {
+      "path": "gtav/src/native/shaders.cpp",
+      "sha256": "a01efe00534dff62c28f081c0be1ea0e8afe7e4932d519da0df57e5199ab5a93",
+      "bytes": 8225
+    },
+    {
+      "path": "gtav/src/native/shaders.h",
+      "sha256": "bef294a0906d39a62d5ed4a122b96bab2132dd2178dfd662bad3f3b6615a35d7",
+      "bytes": 1144
+    },
+    {
+      "path": "gtav/src/native/shaders/gen_resolve_fetch.sh",
+      "sha256": "e0421faba77e71586a92e024a678ae6060ed78d6886cf2f636b5d321d25fc5ba",
+      "bytes": 929
+    },
+    {
+      "path": "gtav/src/native/shaders/native_blit.hlsl",
+      "sha256": "29a655b5c51eb7298f39f5c956cec01bb33eb22f53daff803d161d7aaee801e5",
+      "bytes": 7020
+    },
+    {
+      "path": "gtav/src/native/shaders/native_clear.frag",
+      "sha256": "1e21ffde6573b2c0e98f052002e23a382e878e95347cfd316f2cfa8fd4cbd96d",
+      "bytes": 611
+    },
+    {
+      "path": "gtav/src/native/shaders/native_memory.hlsl",
+      "sha256": "a881f9f7f42917b4fe5cd12dc647b92d0e8b8fe143685bb8d0f233914d1e50ab",
+      "bytes": 3172
+    },
+    {
+      "path": "gtav/src/native/shaders/native_menu.hlsl",
+      "sha256": "fd611d4dee1e8bee656548de7803496a3c1adb936f90668fa933464feb11bab1",
+      "bytes": 1332
+    },
+    {
+      "path": "gtav/src/native/shaders/native_rectlist.hlsl",
+      "sha256": "d73133dd202755bc040c79a2d86501ceca2c34d02895dddc76cc9d40957ce13c",
+      "bytes": 1984
+    },
+    {
+      "path": "gtav/src/native/shaders/native_resolve_compute.comp",
+      "sha256": "81e0fab5b9610348dbd3679863f9ad3a81a8f0ae2a058afd37d05868633cfe17",
+      "bytes": 1892
+    },
+    {
+      "path": "gtav/src/native/shaders/native_resolve_fetch.frag",
+      "sha256": "0fce8ffd719b9b8b17219971249c43fab6b933334d3663af5f685b5afceca087",
+      "bytes": 1844
+    },
+    {
+      "path": "gtav/src/native/shaders/native_resolve_fetch.vert",
+      "sha256": "e7cf83405a802b03802cc18cd2b63b1c642b14c7138ae4fc9860642db641e744",
+      "bytes": 294
+    },
+    {
+      "path": "gtav/src/native/shaders/native_resolve_fetch_shaders.h",
+      "sha256": "5f0676f3a067e9946aef065507a3225c630467f482d6ebf2b93ed7f245e14ff9",
+      "bytes": 60167
+    },
+    {
+      "path": "gtav/src/native/stats.cpp",
+      "sha256": "17457baeac32355d797f36755ed52f8e445dc9f5db99d543d0666741ee660098",
+      "bytes": 3035
+    },
+    {
+      "path": "gtav/src/native/stats.h",
+      "sha256": "faff7fde6edc59cdb84ef440e02fa8c4cddf4a4579856f7481c8903cc5cc1b84",
+      "bytes": 612
+    },
+    {
+      "path": "gtav/src/native/textures.cpp",
+      "sha256": "20ba23d831416b10269082d875ac12bdbc9c45912f9291b7fe543a5c07b4f693",
+      "bytes": 24408
+    },
+    {
+      "path": "gtav/src/native/textures.h",
+      "sha256": "30b184eb600739653281e1d63a24da30b5210863460ccf0f8b746589db09e98d",
+      "bytes": 1750
+    },
+    {
+      "path": "gtav/src/native/thor_boot_log.h",
+      "sha256": "e49750703079c7187e9aee18d371b6d274b9075060af710fbbadf6ae90f78ef6",
+      "bytes": 6669
+    },
+    {
+      "path": "gtav/src/native/thor_density.h",
+      "sha256": "c7e1ae38cd2aacb6d627bb1a7a920eda374746ab65fa58812ca53307964f0066",
+      "bytes": 405
+    },
+    {
+      "path": "gtav/src/native/thor_evidence.cpp",
+      "sha256": "e6cb4eae97f02af56c1014e904b6846fdff42416aa138fffb789882cd0632f80",
+      "bytes": 2651
+    },
+    {
+      "path": "gtav/src/native/thor_evidence.h",
+      "sha256": "6c0b5c36699c2331c9203b9ea66b0ffec5a1e73403fa7383d69ad998c0e54431",
+      "bytes": 259
+    },
+    {
+      "path": "gtav/src/native/thor_pause.cpp",
+      "sha256": "4d047aa1d95da46e275b1fe125a79d8a4b9893eac0402de34877542e7cfe0b8a",
+      "bytes": 6641
+    },
+    {
+      "path": "gtav/src/native/thor_pause.h",
+      "sha256": "c78876bb717311f8d1277b5a768c9927daa687bb5aaa246021eb00f1dc4eb615",
+      "bytes": 622
+    },
+    {
+      "path": "gtav/src/native/thor_pause_state.h",
+      "sha256": "c968e2f7e4e80dd534e8cf2ccfb5508487bc78405e523dfe39d271351f2065c4",
+      "bytes": 4750
+    },
+    {
+      "path": "gtav/src/native/thor_profiles.h",
+      "sha256": "c3808fbf55f78e84f678a1d280655a692b33d78f41fce396519996d15b7ae1af",
+      "bytes": 1817
+    },
+    {
+      "path": "gtav/src/native/thor_resource_policy.h",
+      "sha256": "b002f4036ca8552d5c612173491160d3b3ea8769d02a1dfb6466463615ee3780",
+      "bytes": 2911
+    },
+    {
+      "path": "gtav/src/native/thor_resources.cpp",
+      "sha256": "fd69174e2f192d4414e2fed0d5b0b91fbf919a99b1bb4c9a1ac98c75daaa1cd0",
+      "bytes": 7817
+    },
+    {
+      "path": "gtav/src/native/thor_resources.h",
+      "sha256": "fa5ea540135c309f472f8ea353d8efba8721ca6b2653e365ac36dd8ad00bdbd8",
+      "bytes": 753
+    },
+    {
+      "path": "gtav/src/native/thread_name.h",
+      "sha256": "3f295dd110b93ba3ebdd89c28d2324c61b9dec802f9fc8022da5469077eef64f",
+      "bytes": 1107
+    },
+    {
+      "path": "gtav/src/native/touch_controls.cpp",
+      "sha256": "5e58aedfa304f1c77d9fbe519422c52bdf50dbd73470f74edb82f16258a02260",
+      "bytes": 12419
+    },
+    {
+      "path": "gtav/src/native/touch_controls.h",
+      "sha256": "6fd226d5639acdbfe7f5046097eede10fc3a1a32bbfc7232c1da38ffea9f2e52",
+      "bytes": 910
+    },
+    {
+      "path": "gtav/src/native/vertex_layout.h",
+      "sha256": "dd5b03425e31f957b430b94343890891714c00b1a6fe6489d3067003c66cbf65",
+      "bytes": 6073
+    },
+    {
+      "path": "gtav/src/native/write_watch.cpp",
+      "sha256": "fb194cab5214fe57f9f676398171fb190c0c368a7a5cb8da174b89cec283383b",
+      "bytes": 22761
+    },
+    {
+      "path": "gtav/src/native/write_watch.h",
+      "sha256": "05e12dd7d7d35391d637551da1986f1cb345af5d92b995e81ecdaa07d3edc9a3",
+      "bytes": 2556
+    },
+    {
+      "path": "gtav/src/native/xenos_regs.h",
+      "sha256": "66796b009eaa02c979c3324718a055a7207da6a1ed0c5fe5fa7570fe49bd4020",
+      "bytes": 4163
+    },
+    {
+      "path": "gtav/src/pc_controls.cpp",
+      "sha256": "b72ccd69be29436cb02c0286893b4101ab57d29ef3fe9053d788c35c14142586",
+      "bytes": 38756
+    },
+    {
+      "path": "gtav/src/pc_controls.h",
+      "sha256": "688b5c67719d08579b4384e76a68a30ea5fbe04d7b548b3a2cacc543d37d23eb",
+      "bytes": 241
+    },
+    {
+      "path": "gtav/src/pgo_dump.cpp",
+      "sha256": "37d0c9046a3dcf763790f22a9c76597e765e761eebf6bda0a7f9efc15168af4b",
+      "bytes": 777
+    },
+    {
+      "path": "gtav/src/script_timer_fix.cpp",
+      "sha256": "fe1be9b271f6bac5e151a5f0a92cd9673361d4a215c13428a9d3a18363d12136",
+      "bytes": 2416
+    },
+    {
+      "path": "gtav/src/wait_profile.cpp",
+      "sha256": "b383899fcb6f64abae294b592a715c4244e6f68413bd1da9304c0dbcabbaf818",
+      "bytes": 9841
+    },
+    {
+      "path": "gtav/src/wait_profile.h",
+      "sha256": "3934e53651d410d58b3c9268689169fdefe23af8de8cdca4979b29f05b2b457b",
+      "bytes": 367
+    },
+    {
+      "path": "hangdump.sh",
+      "sha256": "f13bad7e9c147edf988ec10c6a4737d96f6ed5f2066c6f9cb61e9d95b8958169",
+      "bytes": 627
+    },
+    {
+      "path": "loader/CMakeLists.txt",
+      "sha256": "f2f4901e1411c7ffd75ac509a5bcdc61c758235eeb4be5ef46c7b58d2d3fea7d",
+      "bytes": 3862
+    },
+    {
+      "path": "loader/src/Info.plist.in",
+      "sha256": "aaa349f401d7911ec60bdb2cb5753179bb069fc843985dca0861d4526bd78502",
+      "bytes": 946
+    },
+    {
+      "path": "loader/src/install.cpp",
+      "sha256": "f54ef4135bcf97915eb18585dc0e5727572705ca45741df71b58f25e33736aa0",
+      "bytes": 109753
+    },
+    {
+      "path": "loader/src/install.h",
+      "sha256": "05e63294240b6c09424a74c503b58b0ba8c1d716328b2e5fdf82d803581a17c9",
+      "bytes": 5146
+    },
+    {
+      "path": "loader/src/launcher.manifest",
+      "sha256": "c535a8626b060e5e4260043c3e65912f3f4e5b5d48a88ca71213995ed1d686e0",
+      "bytes": 900
+    },
+    {
+      "path": "loader/src/main.cpp",
+      "sha256": "c5456d7f3b414de513e68bef085d9c9881e23d342a06d7c41591403aa0c9fd43",
+      "bytes": 16640
+    },
+    {
+      "path": "loader/src/main_linux.cpp",
+      "sha256": "c84473efa4ab21b3e32a997b7886587c5ca067d2eb50e455b5fb344add48e799",
+      "bytes": 30492
+    },
+    {
+      "path": "loader/src/main_mac.mm",
+      "sha256": "106fb908c0e42c1e896ba4bdb6b663cd63d985cc6d4588e999cb107375e285ea",
+      "bytes": 19510
+    },
+    {
+      "path": "loader/src/sources.cpp",
+      "sha256": "abaa7b00462131bbf69457674bcc586b961d3d1b5531d57190d1178594f4aff8",
+      "bytes": 18022
+    },
+    {
+      "path": "loader/src/sources.h",
+      "sha256": "a8e1dcec5070c9e0336f33df7898fc616514ce83dc7c8f3c9c3fdb7e3efee76d",
+      "bytes": 2401
+    },
+    {
+      "path": "night_compare.sh",
+      "sha256": "7ee039b1152d0cec1b42ad86b5b6eadd5a4ec22df2bf45525045c163f3313dbd",
+      "bytes": 1208
+    },
+    {
+      "path": "night_perf.sh",
+      "sha256": "79c7b0afa4d88d062cad38a9050c5cfe8fd23cf399674c1009d89cb85862d23b",
+      "bytes": 1097
+    },
+    {
+      "path": "play.cmd",
+      "sha256": "c2fc21342b73e8238c48fd703ff71bf44edadc2ebe016e6bf7adf85236a9f8e4",
+      "bytes": 349
+    },
+    {
+      "path": "play.ps1",
+      "sha256": "921177da6b15151273168b25ad4cc248df3bd43ab19e8d0f6da25f31b5e3f566",
+      "bytes": 2035
+    },
+    {
+      "path": "play.sh",
+      "sha256": "877cbfbeac86a9e663f012eddd993f4e47aacd173046f9e8c92d5b908721cc2c",
+      "bytes": 1670
+    },
+    {
+      "path": "play_compare.cmd",
+      "sha256": "9447ea74b401d82ba420b3848e8a1d71a51ea274814d248e5b5cd7df996d5beb",
+      "bytes": 431
+    },
+    {
+      "path": "play_mac.sh",
+      "sha256": "b99385cf613e2af5eb01a5e71b1ea55484c3493ae2a30a3011b40cdd0c563966",
+      "bytes": 1481
+    },
+    {
+      "path": "plume-gtav.patch",
+      "sha256": "1ab0a19326d51b65bb8e7bae72e0f8fe18352d285d576f1033974701f0223c67",
+      "bytes": 70227
+    },
+    {
+      "path": "rexglue-sdk-gtav-linux.patch",
+      "sha256": "8146c223fd12fab655cc6b1e63c60d965d9ec40067ff471d6e5a3959bd79281e",
+      "bytes": 250076
+    },
+    {
+      "path": "rexglue-sdk-gtav-windows.patch",
+      "sha256": "8713ec2fd66b1c50b864b826db59c46ee4f506f173377d3b87ddad890d6fea1f",
+      "bytes": 42240
+    },
+    {
+      "path": "scripts/derive_entries.py",
+      "sha256": "2d1911010160fb7603bf73d07246b27e456fa0fb1a5d31e4d0ca745a7442ff10",
+      "bytes": 3490
+    },
+    {
+      "path": "scripts/extract_basefile.py",
+      "sha256": "e31c4dd8464c3cac2cf137ca3c8e948e58ea598a0c1ed5851bfc4de8f90ee826",
+      "bytes": 1316
+    },
+    {
+      "path": "scripts/find_hidden_entries.py",
+      "sha256": "f103800174856b9c5062d859c2f04b0456f75f9dd8f948d6a58b6b6641dc41f9",
+      "bytes": 3950
+    },
+    {
+      "path": "scripts/find_ptr_targets.py",
+      "sha256": "49a02183a0dc3d5d5b28d49bce6eb35036bd2d0869b7c2e5c3f8ccdbf5cbc965",
+      "bytes": 5665
+    },
+    {
+      "path": "scripts/normalize_manifest.py",
+      "sha256": "7812583b9e01c61631e7e38fe3781bbf9bc54d0ee718a48e5ffe61de784f6c4e",
+      "bytes": 1043
+    },
+    {
+      "path": "scripts/stfs_extract.py",
+      "sha256": "f0a5889ec4203ffbd5b1be471af020d37ed4dad68a1148a056473b37d21a5ac3",
+      "bytes": 4732
+    },
+    {
+      "path": "scripts/xiso.py",
+      "sha256": "5919b28c08dbaa63b0a72785c29bd7b17ba5b168479540a7a88888f3c2c363db",
+      "bytes": 2894
+    },
+    {
+      "path": "scripts/xiso_adb.py",
+      "sha256": "37163f924d250bc9f87605689796af6a63b7aea5ec122d771fea1d4cb318a42c",
+      "bytes": 3081
+    },
+    {
+      "path": "sdl3-gtav.patch",
+      "sha256": "a6f1740729bed42fbb6b701a25971e11b4a2c950cc66cf61f62f50ae0ea988d2",
+      "bytes": 2034
+    },
+    {
+      "path": "tests/StorageMaintenanceTest.java",
+      "sha256": "a0df21630aba5aca234c0a490f9e71ecbc2cae640541d0e61b7ed78499b8a9ef",
+      "bytes": 9798
+    },
+    {
+      "path": "tests/android/ThorUiRenderTest.java",
+      "sha256": "55f559298d232063240249d6b94b0c7ccee55434e04e83669feaae17c3a4a98d",
+      "bytes": 8301
+    },
+    {
+      "path": "tests/android/robolectric-pom.xml",
+      "sha256": "85c1d69310359e72f8c6c678161d15376842c9b6b4612e1713073bea6d2bc1c5",
+      "bytes": 890
+    },
+    {
+      "path": "tests/android/robolectric-sdk-provenance.json",
+      "sha256": "b79059c50f1e044bd3044972a13b66ae63ae9053ac364b6903664cc9050a90a5",
+      "bytes": 497
+    },
+    {
+      "path": "tests/native_menu_preview.cpp",
+      "sha256": "083990ba26f7fabe850d480d7c93f17616176bd20d4e7bd8df031dd145df9e53",
+      "bytes": 7922
+    },
+    {
+      "path": "tests/native_menu_preview_stubs/SDL3/SDL_system.h",
+      "sha256": "adc5be205619af622bfe86bdc96499bf0741d29e1e333213c116751332a70410",
+      "bytes": 112
+    },
+    {
+      "path": "tests/native_menu_preview_stubs/rex/cvar.h",
+      "sha256": "b3120b8237e8fe94ee2f7a217f69a0d6b62f80b241b820ffbd79509dc87a51d9",
+      "bytes": 107
+    },
+    {
+      "path": "tests/native_menu_preview_stubs/rex/logging.h",
+      "sha256": "3726fbf270f8b13ab3f768a8550cec529a10d1fc24ba6c9bbcc4767481b9032f",
+      "bytes": 161
+    },
+    {
+      "path": "tests/run_storage_maintenance_test.sh",
+      "sha256": "3f3850048b33624adbab96b6bdd5b9874368eee38c05e3741c1c311672ae4065",
+      "bytes": 614
+    },
+    {
+      "path": "tests/run_thor_install_test.sh",
+      "sha256": "e2c71c6399c7d89a03b6c95f24e806b2392426cce5fea2f6aaf5f4ff60a233ef",
+      "bytes": 1113
+    },
+    {
+      "path": "tests/thor_boot_log_test.cpp",
+      "sha256": "de0f7f57c359a0d8dd29d43c2ef2d818a752518c49b375599c1da60d4ab18e49",
+      "bytes": 2764
+    },
+    {
+      "path": "tests/thor_install_test.cpp",
+      "sha256": "88168f4f388b9607cf07aaf6217c736f431c806f4b539682fd691bfee4ba7091",
+      "bytes": 26996
+    },
+    {
+      "path": "tests/thor_pause_state_test.cpp",
+      "sha256": "052ba1b16582f8b28013546c63c1bf255e8550293288d45cdb41387000e836c7",
+      "bytes": 2947
+    },
+    {
+      "path": "tests/thor_resource_policy_test.cpp",
+      "sha256": "0bc1bec5a01c8af1213f5c7a9a31dbd91a9bb38065e18d946a87e4781a663dec",
+      "bytes": 3099
+    },
+    {
+      "path": "tests/thor_swapchain_policy_test.cpp",
+      "sha256": "52b24e968b557d5a05cfd143d47c3f2479a0476e4d4c746764590a03a9da2040",
+      "bytes": 1479
+    },
+    {
+      "path": "tests/verify_native_menu_preservation.py",
+      "sha256": "2ecbe2fdef623f378d07fec2107016c61c37969e0c41919857bdda9e72a7077b",
+      "bytes": 4554
+    },
+    {
+      "path": "tools/android/ab.sh",
+      "sha256": "619a796b480770d500a0d86cb1e73b992768aafdd764ab50c8608829b70167cd",
+      "bytes": 2447
+    },
+    {
+      "path": "tools/android/app/AndroidManifest.xml",
+      "sha256": "924f3872a7fae363daa53030d76cc8ad083d4809a1bcfb9506ec98bf793c015f",
+      "bytes": 3692
+    },
+    {
+      "path": "tools/android/app/java/com/gtavrecomp/app/BuildService.java",
+      "sha256": "0e36a8047a5e77f4897f815bd483a69f9c3a4481e509df213f6748e7be622640",
+      "bytes": 5087
+    },
+    {
+      "path": "tools/android/app/java/com/gtavrecomp/app/DiagnosticsActivity.java",
+      "sha256": "c5949675703da66cf1f6ec9323afc38989ab554dab8c9840ab340e92d973fe20",
+      "bytes": 15525
+    },
+    {
+      "path": "tools/android/app/java/com/gtavrecomp/app/DriverActivity.java",
+      "sha256": "c2aef5b49d704cb2dadd7621d2a031efcda910dbe71a5f6b56dc3b0c533c0b08",
+      "bytes": 5130
+    },
+    {
+      "path": "tools/android/app/java/com/gtavrecomp/app/DriverArchiveInspector.java",
+      "sha256": "a142c4743d9d6880b8d28fd2000439101563e567fa293fd0589d979d237b4d5f",
+      "bytes": 17222
+    },
+    {
+      "path": "tools/android/app/java/com/gtavrecomp/app/GameActivity.java",
+      "sha256": "5e83ed7a060e7b6d4a84729119980d60c901d1f97bf2695af0b58c6a6e5b7c9a",
+      "bytes": 5705
+    },
+    {
+      "path": "tools/android/app/java/com/gtavrecomp/app/GameSettings.java",
+      "sha256": "4357f06caf49f7c9883f681fc5f31213f4eb0578f7882cba4441dafb4b29b64b",
+      "bytes": 4251
+    },
+    {
+      "path": "tools/android/app/java/com/gtavrecomp/app/GpuDriverManager.java",
+      "sha256": "887929e667f2b8e5ec2f67826d32ec13fa83a3c3796b621239b8af5c985992e5",
+      "bytes": 20281
+    },
+    {
+      "path": "tools/android/app/java/com/gtavrecomp/app/InstallJob.java",
+      "sha256": "8e42635786e6fc318fce4487930e1197575bfbd69d0c6fc8de120ecad9c3da47",
+      "bytes": 26079
+    },
+    {
+      "path": "tools/android/app/java/com/gtavrecomp/app/LaunchStatus.java",
+      "sha256": "5785f73a4fc471ca8bd39732abbdeac188d012910a997db56d4573089899b368",
+      "bytes": 6510
+    },
+    {
+      "path": "tools/android/app/java/com/gtavrecomp/app/MenuActivity.java",
+      "sha256": "f8dba5ebbc8ac0358d9a004f4968262c187f560377fafa502ee5eab846102aee",
+      "bytes": 823
+    },
+    {
+      "path": "tools/android/app/java/com/gtavrecomp/app/RuntimeEvidence.java",
+      "sha256": "281a119c09bd18cb579210c273549f4c6d534c2c0d96491272d9278f8dbeacba",
+      "bytes": 7858
+    },
+    {
+      "path": "tools/android/app/java/com/gtavrecomp/app/SettingsActivity.java",
+      "sha256": "e1e7bde64c4269a64fbb815432862e0877b915893665a4a88184e02fc2b71a48",
+      "bytes": 12687
+    },
+    {
+      "path": "tools/android/app/java/com/gtavrecomp/app/SetupActivity.java",
+      "sha256": "05e242ff89e60bbe74457f8f3488dd7dfb061892e807cf0ee193537e39d4d3d4",
+      "bytes": 11295
+    },
+    {
+      "path": "tools/android/app/java/com/gtavrecomp/app/ShaderCaches.java",
+      "sha256": "edcb231cb8e55fc68a11c66dbbbd787f1277a17c95ebb5fb2ee6bc65602cc0bc",
+      "bytes": 2741
+    },
+    {
+      "path": "tools/android/app/java/com/gtavrecomp/app/StorageActivity.java",
+      "sha256": "b8434f55c2a35eb3e39ee646cf0286f8c0ae30d685bf66193b01fe32410dd783",
+      "bytes": 12640
+    },
+    {
+      "path": "tools/android/app/java/com/gtavrecomp/app/StorageMaintenance.java",
+      "sha256": "2fc560c1d722ba9016c8830f11aa564e5df1a7e4db65ba090cb38e7e517ea99d",
+      "bytes": 10385
+    },
+    {
+      "path": "tools/android/app/java/com/gtavrecomp/app/StoragePaths.java",
+      "sha256": "c921769f6b0f031dcce149df2cf95577dbd807ec02acb34fedd62afd48025e70",
+      "bytes": 6048
+    },
+    {
+      "path": "tools/android/app/java/com/gtavrecomp/app/ThorActivity.java",
+      "sha256": "0f044fba2183512acdeafb443092758705e4d654cc87c5dc0205be8bb07c684b",
+      "bytes": 11373
+    },
+    {
+      "path": "tools/android/app/java/com/gtavrecomp/app/Ui.java",
+      "sha256": "0b2ee40cd31610b4b91532a576bad14a4f2cd725101d5c1783d2c33d73564356",
+      "bytes": 10571
+    },
+    {
+      "path": "tools/android/app/res/drawable-nodpi/ic_launcher_foreground.png",
+      "sha256": "7a25e64bf49fd4b284a70de5aa819301f512685e0bb2ed6dc5aab1ec4665dd49",
+      "bytes": 50392
+    },
+    {
+      "path": "tools/android/app/res/drawable-nodpi/ic_launcher_monochrome.png",
+      "sha256": "6ae45d82353714a79f8906f7ac8d0095edd84e68df472d2b3cad59704152b768",
+      "bytes": 9214
+    },
+    {
+      "path": "tools/android/app/res/drawable-nodpi/los_santos_backdrop.webp",
+      "sha256": "b5a9c9418a7efd16f34d748c9a60e6c27ceca64a21946f7262f84385b06d4b3a",
+      "bytes": 188756
+    },
+    {
+      "path": "tools/android/app/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "sha256": "32715ff646f6b9fef7c321138e4a14556c4a1f98a87b06070b56f41643dad718",
+      "bytes": 270
+    },
+    {
+      "path": "tools/android/app/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "sha256": "32715ff646f6b9fef7c321138e4a14556c4a1f98a87b06070b56f41643dad718",
+      "bytes": 270
+    },
+    {
+      "path": "tools/android/app/res/mipmap-anydpi-v33/ic_launcher.xml",
+      "sha256": "bbaf996b7b1356da55819d20c1920c34e20b1288fe7cec441aefeda5ea53d24a",
+      "bytes": 341
+    },
+    {
+      "path": "tools/android/app/res/mipmap-anydpi-v33/ic_launcher_round.xml",
+      "sha256": "bbaf996b7b1356da55819d20c1920c34e20b1288fe7cec441aefeda5ea53d24a",
+      "bytes": 341
+    },
+    {
+      "path": "tools/android/app/res/mipmap-hdpi/ic_launcher.png",
+      "sha256": "abc6ca46a282cca169c891d24240424cb7b3f612141ad44c5046c2a2bc2c94c3",
+      "bytes": 4821
+    },
+    {
+      "path": "tools/android/app/res/mipmap-hdpi/ic_launcher_round.png",
+      "sha256": "abc6ca46a282cca169c891d24240424cb7b3f612141ad44c5046c2a2bc2c94c3",
+      "bytes": 4821
+    },
+    {
+      "path": "tools/android/app/res/mipmap-mdpi/ic_launcher.png",
+      "sha256": "cafb129dac2aedd76d8d5d8f09d2be2317dc302d176a55d915a6f2a1ad0ecef0",
+      "bytes": 2837
+    },
+    {
+      "path": "tools/android/app/res/mipmap-mdpi/ic_launcher_round.png",
+      "sha256": "cafb129dac2aedd76d8d5d8f09d2be2317dc302d176a55d915a6f2a1ad0ecef0",
+      "bytes": 2837
+    },
+    {
+      "path": "tools/android/app/res/mipmap-xhdpi/ic_launcher.png",
+      "sha256": "f54e48f42ade398c2bce63261799424322cd63e3641485b83ebf945e62d6ae00",
+      "bytes": 7553
+    },
+    {
+      "path": "tools/android/app/res/mipmap-xhdpi/ic_launcher_round.png",
+      "sha256": "f54e48f42ade398c2bce63261799424322cd63e3641485b83ebf945e62d6ae00",
+      "bytes": 7553
+    },
+    {
+      "path": "tools/android/app/res/mipmap-xxhdpi/ic_launcher.png",
+      "sha256": "77077b7892a64feb29c21236af7456c0fb5940c5d0821bc6ede5b8c3a407c18c",
+      "bytes": 14883
+    },
+    {
+      "path": "tools/android/app/res/mipmap-xxhdpi/ic_launcher_round.png",
+      "sha256": "77077b7892a64feb29c21236af7456c0fb5940c5d0821bc6ede5b8c3a407c18c",
+      "bytes": 14883
+    },
+    {
+      "path": "tools/android/app/res/mipmap-xxxhdpi/ic_launcher.png",
+      "sha256": "c47b407c1fc9745c6930dcf62e58760a74a2d4acf5c7de832ee248a0c70d1344",
+      "bytes": 25582
+    },
+    {
+      "path": "tools/android/app/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "sha256": "c47b407c1fc9745c6930dcf62e58760a74a2d4acf5c7de832ee248a0c70d1344",
+      "bytes": 25582
+    },
+    {
+      "path": "tools/android/app/res/values/launcher_icon.xml",
+      "sha256": "50145c6e6060b2589be8489adb19db5ee24676fa967734177543b90b96f18431",
+      "bytes": 121
+    },
+    {
+      "path": "tools/android/app/res/values/styles.xml",
+      "sha256": "37c81e97c4cb386dbb295013d6985cfcd7caba8c48c649857058e86c9d2d608b",
+      "bytes": 697
+    },
+    {
+      "path": "tools/android/args.txt",
+      "sha256": "853106de4785ee0d2bd2c951b6efff513bfd3b03eabd4a837180c79ab8fcba83",
+      "bytes": 490
+    },
+    {
+      "path": "tools/android/artwork/NOTICE.txt",
+      "sha256": "353e32276cc73b1721cb2c4fc274c4363bac6c7c985ce2f382f790a5cd7c0542",
+      "bytes": 961
+    },
+    {
+      "path": "tools/android/artwork/icon-source.png",
+      "sha256": "d76ad7b94c627644ad103bc0a326185639c1b36da039c092abc44028da09c5cb",
+      "bytes": 795937
+    },
+    {
+      "path": "tools/android/artwork/los-santos-source.png",
+      "sha256": "daec15e42f1c22dac343c938366b0fc5ff86328438419edbdc0ef5e90224c523",
+      "bytes": 2040052
+    },
+    {
+      "path": "tools/android/artwork/sources.json",
+      "sha256": "8e6d61a0a1f95adf25fcabaf964a7090f413aad3ca8faa030ba32339dd2c1420",
+      "bytes": 527
+    },
+    {
+      "path": "tools/android/build_apk.sh",
+      "sha256": "6c89b367d15062edd8e4f2ed8a1de11480a152c29b681aa79be0bd76a6f8652c",
+      "bytes": 4358
+    },
+    {
+      "path": "tools/android/build_dxc.sh",
+      "sha256": "86e02e188bff6b129a12ce5f3c4ded3f36ef909e65a81156a5bcc8f3cb0fea1b",
+      "bytes": 3223
+    },
+    {
+      "path": "tools/android/build_game.sh",
+      "sha256": "1987302ace2f7d4525364a72547e07b442f73f7daa0933f9e93383a5f66f6960",
+      "bytes": 1009
+    },
+    {
+      "path": "tools/android/build_llvm.sh",
+      "sha256": "acce2c9f1bb3472e994d45a9d231a8ab70670be32a9ce44c9b70fcd0904aa2b7",
+      "bytes": 3096
+    },
+    {
+      "path": "tools/android/build_sdk.sh",
+      "sha256": "dc0c8833b6f51e3348f6c9dff4907cb334cc8dae6b20933048d3f60646ff9067",
+      "bytes": 1426
+    },
+    {
+      "path": "tools/android/build_xr.sh",
+      "sha256": "3d5e9fb5a0d17df2b0797cf0c24283dfabc93b450b7296a562fe1f75deb93846",
+      "bytes": 2051
+    },
+    {
+      "path": "tools/android/check_shader_fix.sh",
+      "sha256": "d3189fed299a18d3883145851c046aa1bf4630495f6dc30a8f30f1a9f0c67bf6",
+      "bytes": 2148
+    },
+    {
+      "path": "tools/android/cpu_probe.py",
+      "sha256": "8c4b800d84b991d815536e800a873e352e3db89414db787613754dccf96daa69",
+      "bytes": 3786
+    },
+    {
+      "path": "tools/android/cpu_probe.sh",
+      "sha256": "626cd5a441cc6e27299662113d3a0c76e2814624e7b3af7d70795e7b193dc003",
+      "bytes": 3466
+    },
+    {
+      "path": "tools/android/debug_crash.sh",
+      "sha256": "dc85c3d4f890c691561c821d2370443186072ada8df25fdf95f4ef5b66feece4",
+      "bytes": 1740
+    },
+    {
+      "path": "tools/android/lib_ab.py",
+      "sha256": "8c43a001a83a27f57832f5a2ab430825c58699a11b2039a6ebadcf71682eb20d",
+      "bytes": 3516
+    },
+    {
+      "path": "tools/android/lib_ab.sh",
+      "sha256": "6b2f3c31a77d233abc0e3902ac2de115a3105a6bdfa34c141faeaaf8a2cdfc92",
+      "bytes": 5231
+    },
+    {
+      "path": "tools/android/lldb_catch.py",
+      "sha256": "4a4d04ae9aeab7334ca5255ad0a830cdfa4271901778f0d8c3c9a5f1a7d07bf1",
+      "bytes": 1988
+    },
+    {
+      "path": "tools/android/lower_header.py",
+      "sha256": "881b50a0db682d36bc6373b16d271ceee6b8479be524fe972f1c0fb9391ac9e9",
+      "bytes": 1387
+    },
+    {
+      "path": "tools/android/lower_int64.py",
+      "sha256": "4e391c2c73dc851d4b225df1815e58c6c3b4b5273fc9d8d12a300d471bd1f5bf",
+      "bytes": 13331
+    },
+    {
+      "path": "tools/android/make_kit.sh",
+      "sha256": "355cfd22fba0bf5037ba5078703ba62ef6ccf37ede06199d27629dfa1af53d69",
+      "bytes": 3505
+    },
+    {
+      "path": "tools/android/make_shell.sh",
+      "sha256": "dbd0d6fefadac0f189122bef04dcb527758d13a99c0d63fcbd674d26fb48ea1b",
+      "bytes": 2341
+    },
+    {
+      "path": "tools/android/make_spirv.sh",
+      "sha256": "08be70b08cc583aa699cb19a748014548523670e4ed01217642dd5515b2a543c",
+      "bytes": 3209
+    },
+    {
+      "path": "tools/android/profile.sh",
+      "sha256": "fb537473d7d6e8d3acd3691da968dce07b315fa8fdca85686de9ffa92b4790a0",
+      "bytes": 1883
+    },
+    {
+      "path": "tools/android/run.sh",
+      "sha256": "aa6b6ee06de9a9ab0b6d6ba034b23912b07736cb7daa2c55e609c5f3dd59f999",
+      "bytes": 802
+    },
+    {
+      "path": "tools/android/sched_trace.py",
+      "sha256": "4da41e86fdbec09362e931c5725df78e7fc355487eef2cccdb71fe371ffefacd",
+      "bytes": 6882
+    },
+    {
+      "path": "tools/android/sched_trace.sh",
+      "sha256": "d0484ac93ee5f52042dfd461380419c892f594385bbf29b62129269560562526",
+      "bytes": 1043
+    },
+    {
+      "path": "tools/android/set_args.sh",
+      "sha256": "32c44a4ecb72cd3c31bc322d27f7852a98b07a2b2e69cc778bad2a6d559ad56b",
+      "bytes": 482
+    },
+    {
+      "path": "tools/android/shader_fix/CMakeLists.txt",
+      "sha256": "0f3aaf2885e544dbd82219ee09268e4f5d3384321a46c9f1cc13b6f88eaf741d",
+      "bytes": 923
+    },
+    {
+      "path": "tools/android/shader_fix/shader_fix_cli.cpp",
+      "sha256": "ccf964425d9b20fce42b02fa527c084b0d265bb61aa9aae4d0b55376c8de13d0",
+      "bytes": 1713
+    },
+    {
+      "path": "tools/android/symbolize_crash.py",
+      "sha256": "35e0b3ee4b6655fb78e93a6799435557e5b59b6845c5645683db16d736fcec24",
+      "bytes": 2490
+    },
+    {
+      "path": "tools/android/test_shell.sh",
+      "sha256": "c5c550ce7d659030c8806e46cf3f4780435f08328bb836a6cd10cef08af9e99d",
+      "bytes": 908
+    },
+    {
+      "path": "tools/android/thor/build_driver.sh",
+      "sha256": "8b850a181ce9c03114985e575b4e2f7138525f6f17282884b4ed311c155678b9",
+      "bytes": 1306
+    },
+    {
+      "path": "tools/android/thor/driver-CMakeLists.txt",
+      "sha256": "ffec4afdda2d7f4024ca196479dc11e5fed5840bdffd5babc2cbd0ffb6dfd9af",
+      "bytes": 855
+    },
+    {
+      "path": "tools/android/ubo_constants.py",
+      "sha256": "0afe18f8f06b7398651bfd4da9e0346be54f1d65425e6883c25a58ea8f189209",
+      "bytes": 3318
+    },
+    {
+      "path": "tools/android/walk_squares.sh",
+      "sha256": "4a201cfab29472b33b4c529765e1b4d45b8aabe5fedbd421ed993364dd17cae8",
+      "bytes": 2144
+    },
+    {
+      "path": "tools/cutscene_unstick.py",
+      "sha256": "ebe9a33dc51732919619dd4fe345fd305c80943330a85e94de4ce36d0c9461d9",
+      "bytes": 1422
+    },
+    {
+      "path": "tools/fn_match.py",
+      "sha256": "34907a42427c3825e8619fe81523e77c7d4c84a58abb53d17f62a50f18665b27",
+      "bytes": 1673
+    },
+    {
+      "path": "tools/game_dll/build_game_dll.py",
+      "sha256": "96b0a11bc67aa3dec573ce996e9e1fd31f8dd4fa1baa0c10b8814e11cfd5a4af",
+      "bytes": 13028
+    },
+    {
+      "path": "tools/game_dll/codegen.partition.json",
+      "sha256": "2f8dd61b21f0dea6f8777e46947b794df17e76b8354e362aac249ff79d8deb47",
+      "bytes": 2064523
+    },
+    {
+      "path": "tools/game_dll/gen_interface.py",
+      "sha256": "3d3df20c7290762568318a4da4d77e6cc96380a21e3f5f7f430906ec2fe3277d",
+      "bytes": 10126
+    },
+    {
+      "path": "tools/game_dll/libSystem.tbd",
+      "sha256": "376985beb7ed106ae246890a7ce66c255f90b900944f6bc44ee182370923a079",
+      "bytes": 495
+    },
+    {
+      "path": "tools/game_dll/libSystem_ios.tbd",
+      "sha256": "54182a35aaa59c3838b2fc0ecb467d2f7f806b2777652cee873c313bb8718de8",
+      "bytes": 499
+    },
+    {
+      "path": "tools/game_dll/make_expected.py",
+      "sha256": "c0a8b839b79ff55b6cf454c9e52bdab667e41663c9f9c173340fe08539e1ed75",
+      "bytes": 2638
+    },
+    {
+      "path": "tools/ios/Info.plist",
+      "sha256": "e459d037326d386e18d9aae58ac002466e20b90dfeff07af66c4b94bc96f66d6",
+      "bytes": 1952
+    },
+    {
+      "path": "tools/ios/args.txt",
+      "sha256": "be3a027eb51091916adb6db0f7bcad8625a06696a1ed41cae697ff739aaf4bdc",
+      "bytes": 566
+    },
+    {
+      "path": "tools/ios/deploy.sh",
+      "sha256": "8fdae2e879d05e0df9c5de23a73fd09a931efd2b0dad393563455d926e459e59",
+      "bytes": 629
+    },
+    {
+      "path": "tools/ios/install_ipa_dev.sh",
+      "sha256": "bfbda9c9d12eb8246ad0b59975597d231dbd57bde76dd41681eb1b4c49e6f9cc",
+      "bytes": 2430
+    },
+    {
+      "path": "tools/ios/launch_when_unlocked.sh",
+      "sha256": "dd293ac85cb7ed6bfc1200581ded99c4f1cd01c11b50eb6eb8deee7dd5825ab8",
+      "bytes": 421
+    },
+    {
+      "path": "tools/ios/make_app.sh",
+      "sha256": "dd33de2b93e1046b87a4369ac4d81459356920e164c5a06e3d340ac8651e8205",
+      "bytes": 3364
+    },
+    {
+      "path": "tools/ios/make_shell.sh",
+      "sha256": "a3547ba8e2a22b4f441e99b82fee8952ed7f03bd070de25c78725ff570fe08c3",
+      "bytes": 3693
+    },
+    {
+      "path": "tools/ios/make_spirv.sh",
+      "sha256": "9d113f2248f198e79ca48d147a2fea05f6efac87a461f2117408e704c9cb5c99",
+      "bytes": 2680
+    },
+    {
+      "path": "tools/native/ab.ps1",
+      "sha256": "0b99d2d56c191be8de4118bce1351b6f3d144057fd42b2e310f83721bb4c86a3",
+      "bytes": 4080
+    },
+    {
+      "path": "tools/native/ab.sh",
+      "sha256": "903c4ceac5268081e9bb3a5e5a7dadbc7e8fc2ca2f804bbf9f1876d8a5889611",
+      "bytes": 2307
+    },
+    {
+      "path": "tools/native/ab_fit.py",
+      "sha256": "e24349d45d548de0d8a0eac99a469cd7c2b46663cb30f355b39d0b49312b33b6",
+      "bytes": 3415
+    },
+    {
+      "path": "tools/native/ab_shots_diff.py",
+      "sha256": "5139be48763266873bdd8409b59ec8ddf983dad61f2a6f028d7ecae00b483889",
+      "bytes": 5760
+    },
+    {
+      "path": "tools/native/audio_boot_capture.sh",
+      "sha256": "df8375fa6f03b1a791a99981a6f9123b7718cd9b353a81090b608361d5095e75",
+      "bytes": 1753
+    },
+    {
+      "path": "tools/native/audio_bursts.py",
+      "sha256": "2d4af71a0e620cd50b02ab17c2b142874589be6d4291d7637638ad1085fae4f2",
+      "bytes": 3533
+    },
+    {
+      "path": "tools/native/audio_levels.py",
+      "sha256": "8f8d5ab73d61f62fb4c200dd4a799a178dc0a935df13dded1e17df2518e357e0",
+      "bytes": 1664
+    },
+    {
+      "path": "tools/native/audio_marks.py",
+      "sha256": "b4a235b88332fe42c57926a5645a47cf95d59998acf881c9a8b9dd287b10ef3a",
+      "bytes": 2722
+    },
+    {
+      "path": "tools/native/bench.ps1",
+      "sha256": "9c8a51502695ca6f57c04ff7f84a07ab901f809dbe4f3ad1d452519389db6acb",
+      "bytes": 3025
+    },
+    {
+      "path": "tools/native/bench.sh",
+      "sha256": "f36e3283bb437f7dd7ef21ee2cc81afb69d544f1312376827365449b716a325e",
+      "bytes": 5906
+    },
+    {
+      "path": "tools/native/bench_stats.py",
+      "sha256": "e4f0d5062b5d835199cbb0eab7caa5d08d62f8b35532ebc6182d1f353de8c758",
+      "bytes": 4984
+    },
+    {
+      "path": "tools/native/bench_summary.sh",
+      "sha256": "cb25f57d20d734e94b07f68ec5d8d8bbadfa3166f05ccf008bfda095509f30af",
+      "bytes": 892
+    },
+    {
+      "path": "tools/native/bin_ab.sh",
+      "sha256": "6c6a8f38b26d4b0f16d6fedb69ce5818e343818254163903fae4dc10b07ed3be",
+      "bytes": 1116
+    },
+    {
+      "path": "tools/native/bin_ab_linux.sh",
+      "sha256": "65f370e50f1ef20f73b7d1ad375bb3510ad566034ce0a77ef78486c1853bb3d7",
+      "bytes": 4204
+    },
+    {
+      "path": "tools/native/compare_constants.py",
+      "sha256": "7616c9e49d16942e32b196daced2dc538733d0bb6872200712482cc056a20e80",
+      "bytes": 2762
+    },
+    {
+      "path": "tools/native/compare_dump.py",
+      "sha256": "3517470b93ef8678e33d415af0a3b506c59117fe600c67ab5cd499b08ebd3285",
+      "bytes": 7466
+    },
+    {
+      "path": "tools/native/compare_leaf_scale.py",
+      "sha256": "05a5f38390f0924220d8854fb20bc7051985d126393038ba93b199433534e6c2",
+      "bytes": 1913
+    },
+    {
+      "path": "tools/native/compare_raw.py",
+      "sha256": "74acd095357d855793b1297df7b39f77b024adc43474c64d0e327b7daa832cb3",
+      "bytes": 9066
+    },
+    {
+      "path": "tools/native/compare_values.py",
+      "sha256": "21c468846408a74cd2e3a6e1e085a0b1bcfb99788d5227c47024248e631fa23e",
+      "bytes": 1462
+    },
+    {
+      "path": "tools/native/count_squares.py",
+      "sha256": "dee0093d80db5cf90e54a2fc5d7160cc83a8fa02d082556dac02778934a1f170",
+      "bytes": 2768
+    },
+    {
+      "path": "tools/native/cpu_per_frame.py",
+      "sha256": "692fa3dc706cdc50bc622fe950d7d137b31972dc37e6afdb1bee6a47d9bc760f",
+      "bytes": 1460
+    },
+    {
+      "path": "tools/native/drive_stats.py",
+      "sha256": "d7f74b05ae0c51e07664a17134a22f72e44446f68d181a87635189a4adc6006f",
+      "bytes": 2770
+    },
+    {
+      "path": "tools/native/dump_sheet.py",
+      "sha256": "b9c4a64ed9d93d4a4611281f2b74723a157e14e83f42a34ca5fcaae1cc053ef7",
+      "bytes": 1012
+    },
+    {
+      "path": "tools/native/fnsim.py",
+      "sha256": "bff6abff73f875c90dc73d58aad0d5d33d522d659aa46a2dab8b9310d7708811",
+      "bytes": 1937
+    },
+    {
+      "path": "tools/native/fps_from_log.py",
+      "sha256": "99158509e58e0c9242eeba6bc9c6a24ed50969ab09eb01f7701a7712d96595e5",
+      "bytes": 1468
+    },
+    {
+      "path": "tools/native/frag_regs.py",
+      "sha256": "625d65cd588f86b37ca3183af9e035e7787f4a3f73e090c549723f3e10f32be8",
+      "bytes": 704
+    },
+    {
+      "path": "tools/native/gen_probe.py",
+      "sha256": "ab62f6533e064d754d47443362d9fc11d8c31790ac91b92eaf02c540386ae3b4",
+      "bytes": 1304
+    },
+    {
+      "path": "tools/native/genasm.py",
+      "sha256": "cb740a6496766d8c4c406af9c625c0859d5e6925e89ed568d318705e1d512fdb",
+      "bytes": 1507
+    },
+    {
+      "path": "tools/native/gpu_hold.py",
+      "sha256": "4acfc09f517cbe77543bdfa71b0f6768a8410bf30d203716847cbc4d67099695",
+      "bytes": 1310
+    },
+    {
+      "path": "tools/native/gpu_watch.sh",
+      "sha256": "a700b61b77225324d8ca723c453ca6d7f10d9f7e434c529c75bdcd20d0719b06",
+      "bytes": 1130
+    },
+    {
+      "path": "tools/native/gpu_yield.sh",
+      "sha256": "77d65f3732f709a11b09dab6eeaf0825031c96817bbca54618ce267dfcc416de",
+      "bytes": 780
+    },
+    {
+      "path": "tools/native/h2pause.sh",
+      "sha256": "79d30e054b767622e5efd4c3fabcf9c2a651199850825216c76f8a920a55fbfd",
+      "bytes": 777
+    },
+    {
+      "path": "tools/native/headless_run.sh",
+      "sha256": "b7c0567565c9a2e1a7fddb99f26e34903cc7a7f8256f6df27d37610053902df1",
+      "bytes": 1069
+    },
+    {
+      "path": "tools/native/input_drive_straight.txt",
+      "sha256": "194e92c23cb0dfa2b96de0dbfa0b67c73ee3b0008cda0d65efb8e8b93fdc3d91",
+      "bytes": 205
+    },
+    {
+      "path": "tools/native/input_drive_weave.txt",
+      "sha256": "ea6732b2a0632e89792394f1c6889ac1a2e9086b58384f57ed456790568a1909",
+      "bytes": 427
+    },
+    {
+      "path": "tools/native/input_run_around.txt",
+      "sha256": "088d57ffc56d972566b3af9620ca15be2bc69542a7d4928c250421930f0981ac",
+      "bytes": 1683
+    },
+    {
+      "path": "tools/native/input_stand_nudge.txt",
+      "sha256": "71a9739100b5e2f94e15d08650f156447db1257bd49b5821f78f1929593b9b2e",
+      "bytes": 394
+    },
+    {
+      "path": "tools/native/lib_ab.sh",
+      "sha256": "5455fe2fc6a0c22a21c799c27b940d9d325c4c9b8117517fa7c9310c4c6d5849",
+      "bytes": 1328
+    },
+    {
+      "path": "tools/native/lib_ab_linux.sh",
+      "sha256": "42ee61514f7b891eb9776eef9ac416af682271e3e8db61d1895c5f1b3f0de90a",
+      "bytes": 2272
+    },
+    {
+      "path": "tools/native/lit_steps.py",
+      "sha256": "f7815b538165a1bc9eec2512dc391cb0eb941a677f63cf09d4b710058e718c00",
+      "bytes": 3566
+    },
+    {
+      "path": "tools/native/live_shot.sh",
+      "sha256": "44e08f5bbf34ac41951ed689399d4c48048cfd9bf87c3a2d00328930574b610b",
+      "bytes": 675
+    },
+    {
+      "path": "tools/native/metal_pass_bench.mm",
+      "sha256": "2ea7bfe6c8275e0a32ae40eb9133968a4f10b7957ef52ae7e64917580496ef7d",
+      "bytes": 3809
+    },
+    {
+      "path": "tools/native/mst_gpu.py",
+      "sha256": "d7dcff015e68ab25d4fa520a7d6fb997c56a278bbb4a1e5510b043e35c252464",
+      "bytes": 2398
+    },
+    {
+      "path": "tools/native/mst_labels.py",
+      "sha256": "45f5e69af390ae43481ff3cca08eafffa2d24ff7445e5368dd4eb91eb5db12d1",
+      "bytes": 2325
+    },
+    {
+      "path": "tools/native/nv_cfg.py",
+      "sha256": "6a851c3fcfbe72aec28eb1325cc8a81f5face38635f19eeace4e4bd367e48d5f",
+      "bytes": 13846
+    },
+    {
+      "path": "tools/native/nv_livein.py",
+      "sha256": "c8d40e3856a4226404ac6f286e8187fcf03e4ce933a15241b94d0979d504ee26",
+      "bytes": 1524
+    },
+    {
+      "path": "tools/native/nv_liveout.py",
+      "sha256": "b629c62c12f8868df16ca18c74851144f28a89fc4944a9916a05608001165338",
+      "bytes": 1435
+    },
+    {
+      "path": "tools/native/ocean_pass1.py",
+      "sha256": "dcdc12c53d0d124259a23b979e1dbfc0708421521e6397fceb5620430fbe65ab",
+      "bytes": 3958
+    },
+    {
+      "path": "tools/native/ocean_pass5.py",
+      "sha256": "64b835e7b41ec42e9fce0a7fc5fe30b25d7cad88865a3af58b2f393a7db2ecef",
+      "bytes": 3296
+    },
+    {
+      "path": "tools/native/ocean_ref.py",
+      "sha256": "9d94921b2f8fef3f52326482fa74e0ccab9329f4f60e11f2f5df07e6294903f3",
+      "bytes": 4292
+    },
+    {
+      "path": "tools/native/quiet_gate.sh",
+      "sha256": "d04f86830bdb1f119ae9a3bc020a48347307b258cdaf7428269a5d44002c7077",
+      "bytes": 2731
+    },
+    {
+      "path": "tools/native/sample.py",
+      "sha256": "1d9c007e40b2d00eaf52a89aa3834e7def287e2b4af818cb6462d0cd569ff076",
+      "bytes": 7663
+    },
+    {
+      "path": "tools/native/sample_tree.py",
+      "sha256": "a53c63c24e64936740cc0f9972b38c4336548965a44c5d7a91fc43be47fd5003",
+      "bytes": 1240
+    },
+    {
+      "path": "tools/native/segv_at.py",
+      "sha256": "d5e2658da8c357b27f712b518cd1bd68605489107d164c66ca4d94b0e57b497b",
+      "bytes": 637
+    },
+    {
+      "path": "tools/native/shader_census.py",
+      "sha256": "148f78fe316e113ab0dfecacb606267a80a5fc7a33595a02b85b228329cca8a5",
+      "bytes": 3826
+    },
+    {
+      "path": "tools/native/side_by_side.py",
+      "sha256": "6dff3e58be37643a4525eda8cae61898335495c819cabbc7138c762a178ac6e2",
+      "bytes": 2098
+    },
+    {
+      "path": "tools/native/sprof_preload.c",
+      "sha256": "82380e88b3cb6267c4a6cbc947496d4194edfa19c5188127bc47c5c974a36d92",
+      "bytes": 5770
+    },
+    {
+      "path": "tools/native/sprof_report.py",
+      "sha256": "ae40fe569993ad877467739e8254f5586c6b7653018ab380041692296c663e0e",
+      "bytes": 9469
+    },
+    {
+      "path": "tools/native/thp_collapse.py",
+      "sha256": "2516c1963317184d96372f8da42887b0c21a503edeadc012ad00264230005ccf",
+      "bytes": 3849
+    },
+    {
+      "path": "tools/native/thp_preload.c",
+      "sha256": "863e50a688cc33a03990644632d3cff3681f4dffe64cdbcd7c885ab0aec1d4e4",
+      "bytes": 4450
+    },
+    {
+      "path": "tools/native/ts_readers.py",
+      "sha256": "52333e6f6bba9d8733ee60a06ee36b17acb8750e4bcb3e876f52f98e96c1bafd",
+      "bytes": 1319
+    },
+    {
+      "path": "tools/native/ucode_disasm.cpp",
+      "sha256": "ce157c2a7d6576eaf60e0e644fc44f02fb65b26bd2935f4f21654d4301ba0dfb",
+      "bytes": 1958
+    },
+    {
+      "path": "tools/old_traces/cutscene_trace.cpp",
+      "sha256": "ead67bda68eec05bbdc018381eeac449cf2a9dc9fc6b76c1b0d109a33a4cb09e",
+      "bytes": 9219
+    },
+    {
+      "path": "tools/release/README.txt",
+      "sha256": "0d951ffda145427d796d1a09f0467d675811ffac43d186ca6f52fd1e05c68c82",
+      "bytes": 5506
+    },
+    {
+      "path": "tools/release/README_LINUX.txt",
+      "sha256": "28b5713995e82dc9c7fc5cb6f8d88cd7a3927a620968596dc5338891aea47f43",
+      "bytes": 8313
+    },
+    {
+      "path": "tools/release/README_MACOS.txt",
+      "sha256": "f60f2eab90e9ac22a0f5ff7789e12bc48a1bbd2ccd2ec6ea9c159c118a2c07a2",
+      "bytes": 8337
+    },
+    {
+      "path": "tools/release/build_release_linux.sh",
+      "sha256": "33fefe67abdbe924c2607e2954af1054784f0809fa19621e46bec7fa08eaa92a",
+      "bytes": 1371
+    },
+    {
+      "path": "tools/release/build_release_macos.sh",
+      "sha256": "226aeda2e263789b65ca86f7d2035c54be952365b56eb7b5952971dd1a386f4d",
+      "bytes": 4032
+    },
+    {
+      "path": "tools/release/compat/Dockerfile",
+      "sha256": "47bc9aabb53c9a5dcdd75c02f4bedf88f6ef8be0fc7cdb389d84d3fdc52a4796",
+      "bytes": 1457
+    },
+    {
+      "path": "tools/release/compat/build.sh",
+      "sha256": "80571a5328a26bd968138038660a1f5ed950ef59930c0935a952f2c07e3ab0ac",
+      "bytes": 2566
+    },
+    {
+      "path": "tools/release/expected.txt",
+      "sha256": "7f061217065d81aad70751ffe6a790ec46a27c8b5951bcb4c17a3f68783c2993",
+      "bytes": 78148
+    },
+    {
+      "path": "tools/release/lld_libxml2_stub.c",
+      "sha256": "f844f61ca07c51b5a71efc4b99d9ed23719711cd09d8dbc52cdf42b227f6e9fc",
+      "bytes": 1016
+    },
+    {
+      "path": "tools/release/lld_libxml2_stub.map",
+      "sha256": "ee57895f453f4ebb1264be83fe030ff101fe3610fdd3d4763d17db00c8eedf1f",
+      "bytes": 347
+    },
+    {
+      "path": "tools/release/macho_tool.py",
+      "sha256": "230add45813dbf8c963c92cede9b04846dc359525a0a5220d994b8958786dfe7",
+      "bytes": 1377
+    },
+    {
+      "path": "tools/release/make_release.py",
+      "sha256": "275a1770648d855f69ac407d7d180725f6390055994fb65d8402cd1fb35cbf53",
+      "bytes": 12196
+    },
+    {
+      "path": "tools/release/make_release_linux.py",
+      "sha256": "5c566be39f5b819cb897153daab01723128b2c189def3f7d051189af0776e516",
+      "bytes": 12663
+    },
+    {
+      "path": "tools/release/make_release_macos.py",
+      "sha256": "dfaed43f423586e83b6684a6a88b8695fbd19360de8d71173c76db77d46fb354",
+      "bytes": 16088
+    },
+    {
+      "path": "tools/release/make_source_archive.sh",
+      "sha256": "31a82468a4ac5279bf6d4c95b7f3d713fa430f8ad123ef4c980ab24021d56aa0",
+      "bytes": 4410
+    },
+    {
+      "path": "tools/release/scan_release.cmd",
+      "sha256": "f3c8c0dd719d3f4ad34d2256e3b942d4870dce40155a2f683c0a7dd962e8b419",
+      "bytes": 901
+    },
+    {
+      "path": "tools/release/scan_release.sh",
+      "sha256": "b3ee1971bc702963e4edf7e266cdd42fa070409274fa5a731f4a4f562aaa7330",
+      "bytes": 1532
+    },
+    {
+      "path": "tools/release/scan_release_macos.sh",
+      "sha256": "30f5eb4e3bcd5f55951d1ea770a31b0487e029432fc20f0b6956e148e10f5a9e",
+      "bytes": 1856
+    },
+    {
+      "path": "tools/release/taint_scan.py",
+      "sha256": "23ef2f59dec19c0696b7c31eca4ba7372e988157b976e231d75ca7c0e71ede51",
+      "bytes": 10675
+    },
+    {
+      "path": "tools/scripttools/bk.c",
+      "sha256": "06882d5aebda5110961bb21c3a22916e4092d7d8145c86b6d29b90b9e65f382e",
+      "bytes": 812
+    },
+    {
+      "path": "tools/scripttools/dis.py",
+      "sha256": "2f33fd89530d1f6c71985c25b7fc534d3a0f996cd120e8d18fd3101f70b99a07",
+      "bytes": 2988
+    },
+    {
+      "path": "tools/scripttools/gm.py",
+      "sha256": "7a8eccf6ed2a2f4ec52565c131e4609e37246358149c28093da39258471ed2c6",
+      "bytes": 843
+    },
+    {
+      "path": "tools/scripttools/jo.py",
+      "sha256": "421fa7ead33c01673d19d8da050587ca70a6bc57149fe8a88bea81092408efb6",
+      "bytes": 191
+    },
+    {
+      "path": "tools/scripttools/off2g.py",
+      "sha256": "accd40f906639b68ba52d25776b19c5fa55832c319ef240d582a8e34730e627a",
+      "bytes": 200
+    },
+    {
+      "path": "tools/scripttools/scan.c",
+      "sha256": "0af6f33e2327ea2ff205456821415ad67dd5128e269105961e54268c6678ebbd",
+      "bytes": 641
+    },
+    {
+      "path": "tools/scripttools/st.py",
+      "sha256": "9a36aafa8b6f600462cf7c58643bb229916503a167d112f082176a16be86637f",
+      "bytes": 263
+    },
+    {
+      "path": "tools/scripttools/strs.py",
+      "sha256": "ecf668313a75f10923507de5751c0aa17035a9b057cccce3b5fc0c9c833e0eff",
+      "bytes": 316
+    },
+    {
+      "path": "tools/thor/README.md",
+      "sha256": "ad970011fe9d28ff3fa3f6b679405ad514ff5fa4bd4c7111a7d2dd0e924d71b4",
+      "bytes": 14648
+    },
+    {
+      "path": "tools/thor/arm64_smoke.py",
+      "sha256": "2116ceefc9b4505c1f054d25f6cea1ed947297846df746117d533404f10e52a4",
+      "bytes": 7254
+    },
+    {
+      "path": "tools/thor/arm64_smoke_inputs.json",
+      "sha256": "dde3cbe4fe2e8cfa8da765c8e317cbe5d74fcde69a73471c5d0529ffee1f62be",
+      "bytes": 2482
+    },
+    {
+      "path": "tools/thor/build_native.sh",
+      "sha256": "0a8c1918c4e95c73ce7f8528576d730ee805cabb13ad666f84638763776e2dfe",
+      "bytes": 2941
+    },
+    {
+      "path": "tools/thor/collect_licenses.py",
+      "sha256": "3a613397d768979a9fa776cab74b806335049518fa5ceccb077b3826245754bd",
+      "bytes": 8520
+    },
+    {
+      "path": "tools/thor/licenses/Clang-19.1.5.txt",
+      "sha256": "ebcd9bbf783a73d05c53ba4d586b8d5813dcdf3bbec50265860ccc885e606f47",
+      "bytes": 15140
+    },
+    {
+      "path": "tools/thor/licenses/DirectXShaderCompiler-416fab6b5.txt",
+      "sha256": "27a49e35d1da96eba18fba54bc882667ff0ff8c0254f16f2b6e165d605ba7df8",
+      "bytes": 29241
+    },
+    {
+      "path": "tools/thor/licenses/LLD-19.1.5.txt",
+      "sha256": "f7891568956e34643eb6a0db1462db30820d40d7266e2a78063f2fe233ece5a0",
+      "bytes": 15138
+    },
+    {
+      "path": "tools/thor/licenses/LLVM-19.1.5.txt",
+      "sha256": "8d85c1057d742e597985c7d4e6320b015a9139385cff4cbae06ffc0ebe89afee",
+      "bytes": 15141
+    },
+    {
+      "path": "tools/thor/licenses/disruptorplus-LICENSE.txt",
+      "sha256": "a56f05c0dbd9489e928fd3ca22712f90b310fe749ceef47059e895f6a235100c",
+      "bytes": 1077
+    },
+    {
+      "path": "tools/thor/licenses/libcxx-19.1.5.txt",
+      "sha256": "539dd7aed86e8a4f12cbdd0e6c50c189c7d74847e4fecc64ce2c6ee3a01da38b",
+      "bytes": 16703
+    },
+    {
+      "path": "tools/thor/licenses/libcxxabi-19.1.5.txt",
+      "sha256": "e2b35be49f7284a45b7baca8fc7b3ab7440e7902392b2528a457816b5bb2a15c",
+      "bytes": 16706
+    },
+    {
+      "path": "tools/thor/licenses/sources.json",
+      "sha256": "4f1b7650a0f289cd645fac34137814fa4d215feb9a693865cec75020d9a32b6a",
+      "bytes": 1857
+    },
+    {
+      "path": "tools/thor/licenses/tiny-AES-c-unlicense.txt",
+      "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c",
+      "bytes": 1211
+    },
+    {
+      "path": "tools/thor/make_launcher_backdrop.sh",
+      "sha256": "58b684181686915126df86f60cb545824912fb9a87c17bf2e189ec8a32addbce",
+      "bytes": 765
+    },
+    {
+      "path": "tools/thor/make_launcher_icons.sh",
+      "sha256": "821a043340eb40c769aa93415b6a8a598f865fdce5a8597162863b6bad710647",
+      "bytes": 2506
+    },
+    {
+      "path": "tools/thor/package_apk.py",
+      "sha256": "0707db9717f638961d1e83c19d8e57e557ac78b1fcfe39dfc22391e4c1e565fc",
+      "bytes": 17865
+    },
+    {
+      "path": "tools/thor/package_source.py",
+      "sha256": "b3af584d61f1cbdd5b90dd9418c6528a33c79694c2c7f8bb68df84fd51a77c90",
+      "bytes": 11019
+    },
+    {
+      "path": "tools/thor/prepare_sdk_imports.py",
+      "sha256": "1b7d98a213c4fab0278ad309d985d12283ac57e5d671e1ce5dbe07969cdafe64",
+      "bytes": 7651
+    },
+    {
+      "path": "tools/thor/rebuild_sdk.sh",
+      "sha256": "e625d197d88a9063f36918d71bef2f3912400c819d2d7debd76e5368aff498d5",
+      "bytes": 2227
+    },
+    {
+      "path": "tools/thor/record_native_build.py",
+      "sha256": "15924206d669b9e685b78232382ea291c8197e333b3e6289db66952ba4532cf9",
+      "bytes": 1416
+    },
+    {
+      "path": "tools/thor/run_ui_render.py",
+      "sha256": "ff4da3c421efb8807fc8fb75483ed6727a451284d794fb292f26cebcf7f688a6",
+      "bytes": 5953
+    },
+    {
+      "path": "tools/thor/verify_native.py",
+      "sha256": "4757bf05d5a5578bdc5274b198e0ad4a653643b9e8886d51d0b0705b69546c0b",
+      "bytes": 3919
+    },
+    {
+      "path": "xenosrecomp-gtav.patch",
+      "sha256": "2db0491385a319268dc63601d9acde8c434c21491a9650ee24adf4e51e273e55",
+      "bytes": 45701
+    },
+    {
+      "path": "xenosrecomp-win-before-linux-1029.patch",
+      "sha256": "1549aaa98e0eeed8277fe7fc244046b73057a7f1d654712409dabcd0f36af6c2",
+      "bytes": 39164
+    }
+  ],
+  "dependencies": "Complete corresponding build source included; optional smol-v binary shader-dump test corpus omitted. See SOURCE-THOR.txt. Upstream patches are already applied.",
+  "game_assets_included": false,
+  "gameplay_tested_on_thor": false
+}

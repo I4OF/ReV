@@ -1,0 +1,110 @@
+Thor GTA V Native 0.5.0-thor3 — corresponding source
+Prepared 28 November 2026.
+
+This archive includes the fork's actual C++/Java source and the matching dependency
+source trees, plus an authenticated unmodified upstream APK used as an offline
+input to the efficient developer build. It contains no game disc, executable,
+title update, extracted game data, generated game code, player save or translated
+game shader. All game-derived outputs are made only on the user's Android device.
+
+BASE
+  This revision continues the saved 0.5.0-thor2 source archive with a redesigned
+  Android launcher, settings screens, icon and native in-game menu. Earlier native,
+  installer and launcher changes are described in docs/THOR2_CHANGES.md.
+  andrewnakas/gtav-recomp tag v0.5.0-android
+  tag revision 0b0850623c7f24cefd6081a18d1df3996ee167cf
+  upstream binaries built from max-perf 51d0fea; the tag adds documentation.
+  GPL-3.0-or-later; retain the root LICENSE and original notices.
+
+DEPENDENCIES INCLUDED AS SOURCE
+  rexglue-sdk/ : ReXGlue SDK v0.10.0, revision f5337cd, with all source submodules
+    from the official corresponding-source archive. FFmpeg and binutils-derived
+    disassembly code are included. The gtav SDK patch and SDL3 patch are ALREADY
+    APPLIED in these files; do not apply them a second time. This fork also changes
+    the vendored-source completeness check to work without Git metadata.
+  thirdparty/XenosRecomp/ : revision 990d03b and matching submodules; the gtav patch
+    is already applied.
+  thirdparty/plume/ : revision 0ce184b with the original gtav patch and this fork's
+    rootless driver dispatch and pipeline-cache validation changes already applied.
+  thirdparty/libadrenotools/ : revision 8fae8ce254dfc1344527e05301e43f37dea2df80,
+    with linkernsbypass source; retain each component's license.
+
+The root upstream .patch files are retained for provenance. The patched build
+source in this archive is the source used by the native fork build, including the
+additional Plume changes. SOURCE-MANIFEST.json records hashes of the fork's files.
+
+The optional thirdparty/XenosRecomp/thirdparty/smol-v/tests/ binary data corpus is
+omitted. It contains third-party shader dumps and their compressed/expanded forms,
+including Dota 2 and Unity-labelled fixtures. None is an input to this Android
+build or to the smol-v library used by XenosRecomp. The smol-v source, licence,
+build configuration and authored test-program source under testing/ are retained;
+running those optional upstream corpus tests would require obtaining their test
+data separately. No game-derived shader corpus is redistributed by this fork.
+
+ORIGINAL BINARY BUILD INPUT
+  build_inputs/GTAV-upstream-0.5.0.apk
+  SHA-256 0856e2fc8cfebc610b1af0ed52d3f3f9fe7ce3180ee8184de58cb6b7adfbe615
+  Original release: https://github.com/andrewnakas/gtav-recomp/releases/tag/v0.5.0-android
+  Official source archive SHA-256:
+  f0b17693a2d4e19db1f0dad0f5e18281e8c4ad0fd9aa95cfe44aaedf9ce1cc9e
+
+The supplied build scripts reuse the exact upstream SDK/compiler/shader-tool
+binaries by default and rebuild this fork's native game host/renderer, installer,
+entry point, JNI, driver loader and Android application. The final .build.json
+identifies every packaged native binary and whether it was rebuilt.
+
+LLVM 19.1.5 (Clang/LLD) and DirectXShaderCompiler 416fab6b are unmodified upstream
+sources compiled for Android in the original release. Their original build scripts
+are tools/android/build_llvm.sh and build_dxc.sh. Exact license texts are supplied
+under tools/thor/licenses/ and in the APK's third-party license assets. Their
+upstream source is available from github.com/llvm/llvm-project at llvmorg-19.1.5
+and github.com/microsoft/DirectXShaderCompiler at 416fab6b. These permissively
+licensed complete compiler trees are not duplicated in this source archive.
+
+FFMPEG RELINKING
+FFmpeg is linked statically into librexruntime.so under LGPL-2.1-or-later, without
+its GPL/nonfree configuration enabled. Its matching complete source is under
+rexglue-sdk/thirdparty/FFmpeg. To modify it, use the supplied source and
+tools/thor/rebuild_sdk.sh (or adapt the original tools/android/build_sdk.sh), then rebuild the native host against the modified SDK
+and package the matching runtime. The explicit rebuilt-SDK option in tools/thor
+keeps this fork's UI while applying its ARM64/symbol checks. Consult the developer
+README and APK FFmpeg notice for the exact override. Modifying other SDK ABI or
+game-interface definitions requires corresponding native/kit regeneration.
+
+BUILD AND TEST
+  Read docs/THOR_USER_GUIDE.md for the device workflow and honest limitations.
+  Read tools/thor/README.md for the developer native/APK build and signing steps.
+  Set THOR_UPSTREAM_APK to this archive's build_inputs/GTAV-upstream-0.5.0.apk.
+  Developer SDK/NDK/Java/CMake/Ninja tools must already be installed locally.
+  Read docs/THOR_NATIVE_IMPLEMENTATION.md for the runtime integrations and tests.
+  verification/ contains actual host checks and binary provenance, not device
+  gameplay results. No signing private key is included.
+  tools/thor/arm64_smoke.py reproduces the optional ARM64 compiler/linker and
+  Bionic loader smoke test. Its external QEMU/AOSP inputs are documented in
+  tools/thor/arm64_smoke_inputs.json and are not bundled in this source archive
+  or the APK. This userspace test is not Android app or GTA V execution.
+  tools/thor/run_ui_render.py and tests/android/ reproduce actual Java/View
+  rendering with external Robolectric native-graphics developer dependencies.
+  Those developer binaries are not included. Host UI renders are not device or
+  gameplay screenshots. Custom AI-generated interface artwork and its original
+  sources, hashes and notices are under tools/android/artwork/.
+
+The developer packager works from an extracted source archive without a Git
+repository. It preserves existing SOURCE-MANIFEST.json inputs, includes new files
+from the explicit authored source directories, and regenerates the manifest for
+this revision. Runtime/generated game output, prior build outputs and private
+signing material are excluded. Evidence copied from a prior revision remains
+historical; the new final build's verification report identifies checks actually
+performed for thor3 and does not turn old results into new test runs. Recovered
+thor2 test records are retained under verification/historical-thor2/ with their
+original dates and scope.
+
+The release excludes the original repository's derived tools/scripttools maps
+(fn2name.txt, ptrs.txt, handlers.txt, buckets.txt and pro1.natives) as specified by
+the upstream cleanroom-release documentation. Only the small functional address
+bindings required by the authored hooks are documented in the source. The native
+build, compiler kit and included tests do not need those omitted raw maps.
+
+The development environment had no Thor or attached Android execution target and
+no player's game files. Do not turn host build/test success into a gameplay,
+thermal, memory or frame-rate claim.
