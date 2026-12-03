@@ -1,0 +1,16 @@
+Thor launcher artwork — 28 November 2026
+
+The custom GTA V-related launcher icon was generated with AI for this unofficial
+Thor application. It is not an official Rockstar mark or an endorsement.
+The original generated icon is retained as icon-source.png. Android resource
+variants use ordinary resizing, transparent padding and an alpha silhouette for
+themed icons; the source artwork itself is unchanged.
+
+The Los Santos-inspired sunset illustration was also custom-generated with AI
+for this launcher. Its original image is los-santos-source.png; the Android
+backdrop is an ordinary resized and compressed WebP version. It is an original
+interface illustration, not a screenshot or a texture extracted from GTA V.
+
+This artwork is interface decoration, not an extracted game asset. No game disc,
+executable, game world texture or translated game shader is distributed with it.
+GTA V and other referenced names remain trademarks of their respective owners.
