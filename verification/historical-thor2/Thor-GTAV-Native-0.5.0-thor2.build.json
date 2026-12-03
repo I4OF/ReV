@@ -1,0 +1,118 @@
+{
+  "apk_sha256": "f3e456e8405abf78f1276d0fe9a55ebd7115ae806ef7d8614154b4d1629469f9",
+  "upstream_release": "v0.5.0-android",
+  "package": "dev.thor.gtav",
+  "version_code": 5002,
+  "version_name": "0.5.0-thor2-experimental",
+  "upstream_apk_sha256": "0856e2fc8cfebc610b1af0ed52d3f3f9fe7ce3180ee8184de58cb6b7adfbe615",
+  "sdk_mode": "authenticated original SDK",
+  "rebuilt_sdk_hashes": {},
+  "native_build_receipt_sha256": "5f9ec0181c39ac1460920629883075682531fbfafc7f74d6a1053027fbdc3e90",
+  "min_sdk": 30,
+  "target_sdk": 34,
+  "java_compiler": "jdk.compiler javac module, source/target 17",
+  "third_party_license_files": 86,
+  "permissions": [
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.VIBRATE",
+    "android.permission.WAKE_LOCK"
+  ],
+  "native_libraries": {
+    "libc++_shared.so": {
+      "sha256": "7d32ac342ef0c04bd0ecb6215eb6af4de9932ff726a04294fb9d8534297bf9b3",
+      "source_rebuilt": false,
+      "origin": "authenticated upstream APK"
+    },
+    "libclang_exe.so": {
+      "sha256": "b4d401386804d7ab979b6d18748381be74208dcf6518e9faaefd28e2758d5224",
+      "source_rebuilt": false,
+      "origin": "authenticated upstream APK"
+    },
+    "libdxc_exe.so": {
+      "sha256": "f072f8c3ce4587bd974db91822146d50dc2acb23f90c23489306f43d24510569",
+      "source_rebuilt": false,
+      "origin": "authenticated upstream APK"
+    },
+    "libdxcompiler.so": {
+      "sha256": "4f4a46d641c59b009006d55b5570bb89d0207bf95994ae468b2dc9232f8273b6",
+      "source_rebuilt": false,
+      "origin": "authenticated upstream APK"
+    },
+    "libfile_redirect_hook.so": {
+      "sha256": "703c4eab5305ba6f085dd2b7f2b919ee5f414e1262d1d86e42771be1af5ef995",
+      "source_rebuilt": true,
+      "origin": "fork native build"
+    },
+    "libgsl_alloc_hook.so": {
+      "sha256": "253b4b7a0fd9cc23fab7798f27255af6679b540197d677de497d22cb85b17ac8",
+      "source_rebuilt": true,
+      "origin": "fork native build"
+    },
+    "libgtav_driver.so": {
+      "sha256": "556e767e21407dec405f96dc2c098b182f1f89789b87e2747868e0bddb2ed1ad",
+      "source_rebuilt": true,
+      "origin": "fork native build"
+    },
+    "libgtav_fast.so": {
+      "sha256": "711f714c374d270fda6bb429ee7c94e1c7bd023d06da8689b0e1cb1a40e3637f",
+      "source_rebuilt": true,
+      "origin": "fork native build"
+    },
+    "libgtav_setup.so": {
+      "sha256": "9be1684965af9dc8dd01a96f8f91de07ccb204434446987cccaaf108f0cd3662",
+      "source_rebuilt": true,
+      "origin": "fork native build"
+    },
+    "libhook_impl.so": {
+      "sha256": "b063f7a43e4c21fab5003ad4f8fdf51b39e94894fda52e4848f01973909c6f94",
+      "source_rebuilt": true,
+      "origin": "fork native build"
+    },
+    "liblld_exe.so": {
+      "sha256": "f83d2a2d7d421ba44487928c7b62340b28c6e9b99b02af6c943b51d94854cc39",
+      "source_rebuilt": false,
+      "origin": "authenticated upstream APK"
+    },
+    "libmain.so": {
+      "sha256": "1237f6eb0fb70de1f98cfec9918f4ab514d491b18f4ccafdbd0c7a8aebb07681",
+      "source_rebuilt": true,
+      "origin": "fork native build"
+    },
+    "libmain_hook.so": {
+      "sha256": "9b97f3e298e95c6e9547797747bbaf7ff6a42d8408ac366f0ce2f4a52aa7e3fe",
+      "source_rebuilt": true,
+      "origin": "fork native build"
+    },
+    "librexglue_exe.so": {
+      "sha256": "b239c668b94749b9dfd88b63b65ee46976a9a2f506a1e737425d074ed4cb81ab",
+      "source_rebuilt": false,
+      "origin": "authenticated upstream APK"
+    },
+    "librexgpu-xenos.so": {
+      "sha256": "5a8d4f433ae3702d096d36e1a71d491a0576c0fe02ad2d1a7aed5f28b84a81d5",
+      "source_rebuilt": false,
+      "origin": "authenticated upstream APK"
+    },
+    "librexruntime.so": {
+      "sha256": "46455e29f88250471fe8610ac6dbb5386edf71555757af812a7a2f23d2b19612",
+      "source_rebuilt": false,
+      "origin": "authenticated upstream APK"
+    },
+    "libxenosrecomp_exe.so": {
+      "sha256": "e6d7f4e3e0d0a27060a6e92bfeec2b78625e7a6d92cfee2f998588df9f44bd46",
+      "source_rebuilt": false,
+      "origin": "authenticated upstream APK"
+    }
+  },
+  "game_library_included": false,
+  "gameplay_tested": false,
+  "package_checks": [
+    "Java compilation",
+    "ARM64 ELF dependency/symbol closure",
+    "Game import codegen partition coverage",
+    "APK v3 signature",
+    "16 KiB ZIP alignment"
+  ]
+}
