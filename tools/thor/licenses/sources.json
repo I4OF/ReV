@@ -1,0 +1,42 @@
+{
+  "LLVM-19.1.5.txt": {
+    "url": "https://raw.githubusercontent.com/llvm/llvm-project/llvmorg-19.1.5/llvm/LICENSE.TXT",
+    "sha256": "8d85c1057d742e597985c7d4e6320b015a9139385cff4cbae06ffc0ebe89afee",
+    "bytes": 15141
+  },
+  "Clang-19.1.5.txt": {
+    "url": "https://raw.githubusercontent.com/llvm/llvm-project/llvmorg-19.1.5/clang/LICENSE.TXT",
+    "sha256": "ebcd9bbf783a73d05c53ba4d586b8d5813dcdf3bbec50265860ccc885e606f47",
+    "bytes": 15140
+  },
+  "LLD-19.1.5.txt": {
+    "url": "https://raw.githubusercontent.com/llvm/llvm-project/llvmorg-19.1.5/lld/LICENSE.TXT",
+    "sha256": "f7891568956e34643eb6a0db1462db30820d40d7266e2a78063f2fe233ece5a0",
+    "bytes": 15138
+  },
+  "libcxx-19.1.5.txt": {
+    "url": "https://raw.githubusercontent.com/llvm/llvm-project/llvmorg-19.1.5/libcxx/LICENSE.TXT",
+    "sha256": "539dd7aed86e8a4f12cbdd0e6c50c189c7d74847e4fecc64ce2c6ee3a01da38b",
+    "bytes": 16703
+  },
+  "libcxxabi-19.1.5.txt": {
+    "url": "https://raw.githubusercontent.com/llvm/llvm-project/llvmorg-19.1.5/libcxxabi/LICENSE.TXT",
+    "sha256": "e2b35be49f7284a45b7baca8fc7b3ab7440e7902392b2528a457816b5bb2a15c",
+    "bytes": 16706
+  },
+  "DirectXShaderCompiler-416fab6b5.txt": {
+    "url": "https://raw.githubusercontent.com/microsoft/DirectXShaderCompiler/416fab6b5/LICENSE.TXT",
+    "sha256": "27a49e35d1da96eba18fba54bc882667ff0ff8c0254f16f2b6e165d605ba7df8",
+    "bytes": 29241
+  },
+  "disruptorplus-LICENSE.txt": {
+    "url": "https://raw.githubusercontent.com/lewissbaker/disruptorplus/master/LICENSE.txt",
+    "sha256": "a56f05c0dbd9489e928fd3ca22712f90b310fe749ceef47059e895f6a235100c",
+    "bytes": 1077
+  },
+  "tiny-AES-c-unlicense.txt": {
+    "url": "https://raw.githubusercontent.com/kokke/tiny-AES-c/master/unlicense.txt",
+    "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c",
+    "bytes": 1211
+  }
+}
