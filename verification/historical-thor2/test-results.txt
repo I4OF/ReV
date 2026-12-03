@@ -1,0 +1,161 @@
+Thor GTA V Native 0.5.0-thor2-experimental — actual verification report
+Performed 27 November 2026 UTC. This report applies only to the APK hash below.
+
+FINAL ARTIFACT
+File: Thor-GTAV-Native-0.5.0-thor2.apk
+Size: 181143870 bytes
+SHA-256: f3e456e8405abf78f1276d0fe9a55ebd7115ae806ef7d8614154b4d1629469f9
+Package: dev.thor.gtav
+Version: 5002 / 0.5.0-thor2-experimental
+Signing certificate SHA-256: b8bd96c9a4681969bb4c8a41c806cc1b14df8a6bb7bb3b5cdb06a7de39c34a18
+Previous thor1 certificate compared directly: identical; valid update signing identity.
+
+SCOPE
+The real native host, installer, driver integration, Android application and compiler kit were built and packaged. All checks below were performed for thor2; prior thor1 test results are not counted as new passes.
+Actual ARM64 execution was limited to a QEMU-user / genuine AOSP Bionic compiler-linker-loader smoke test. It is not an installed Android app or a complete Android system.
+No connected Android device was available (adb devices -l returned an empty device list); no AYN Thor or player disc/TU27 data was present.
+NOT VERIFIED: APK installation/Activity/service execution on Android, application linker namespaces and SELinux execution rules, full user-game recompilation, game launch/gameplay, Vulkan or Turnip operation, controller interaction on hardware, 30–60 FPS, <=5 GiB process memory, or 50–70 degrees operating temperature.
+
+FRESH NATIVE AND JAVA BUILDS — PASS
+NDK r29 revision 29.0.14206865; Linux x86-64 host; Android arm64-v8a API 30 target; Release mode.
+CMake 3.31.6, Ninja 1.12.1. Upstream SDK binaries authenticated by APK SHA-256 0856e2fc8cfebc610b1af0ed52d3f3f9fe7ce3180ee8184de58cb6b7adfbe615.
+Fresh native build and final incremental completed with exit 0. Rebuilt libgtav_fast, libgtav_setup, libmain, libgtav_driver and four libadrenotools hooks. Nine compiler/SDK/support binaries reuse the authenticated original release.
+Native interface generated: 57 hooks, 106 imported game functions, 9 bridge entries. Packaging verified all 106 function addresses have on-device compilation partitions.
+Compiled 27 current app/SDL Java files using the real JDK 21 javac module, source/target 17, and Android 35 android.jar; D8 release translation completed.
+Java source-set SHA-256 (sorted app paths followed by sorted SDL paths, each path + file hash): dd4b05fd8b2afd41bf620b01dfe6f9e020fd38fc6dee5a4d2e9ff85de5109820
+Final DiagnosticsActivity.java SHA-256: 849bb5942424c234819966382daf0946899ae1c80fe5a1f8b298857c6bd86910
+Both stderr.txt and link_android.log names are present in final DEX; source places them under gamehome/logs and gamehome/data/logs respectively. The last diagnostic allowlist correction was compiled.
+Observed Java warnings: system module path warning for source 17 and upstream deprecation notes; no compilation errors.
+
+Native build command: ANDROID_NDK_HOME=<ndk-r29> THOR_UPSTREAM_APK=<authenticated-upstream.apk> THOR_CMAKE=<cmake> THOR_NINJA=<ninja> tools/thor/build_native.sh
+Packaging command: ANDROID_SDK_ROOT=<sdk> ANDROID_NDK_HOME=<ndk-r29> THOR_SIGNING_KEYSTORE=<private-key> THOR_KEYSTORE_PASSWORD=<private> python3 tools/thor/package_apk.py
+Actual final package output:
+Static ELF check passed: 17 ARM64 binaries, complete declared dependencies, 107 permitted on-device game imports; no original recompiled game functions defined.
+Codegen partition coverage passed: 106 imported game functions assigned.
+Preserved 86 third-party licence/notice files in APK assets.
+warning: [options] system modules path not set in conjunction with -source 17
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+1 warning
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Built /workspace/scratch/c5f56f15d36a/thor2-work/dist/Thor-GTAV-Native-0.5.0-thor2.apk (181,143,870 bytes)
+SHA-256 f3e456e8405abf78f1276d0fe9a55ebd7115ae806ef7d8614154b4d1629469f9
+
+FINAL MANIFEST, CERTIFICATE AND CONTENT ASSERTIONS — PASS
+Compiled manifest: min API 30 (Android 11), target API 34, compile API 35, ARM64 only, required Vulkan 1.2 (4202496).
+debuggable=false; allowBackup=false; extractNativeLibs=true; usesCleartextTraffic=false.
+Launch activity com.gtavrecomp.app.ThorActivity; game activity runs in :game; setup/settings/driver/diagnostics/game components and build service are not exported.
+Actual permissions: android.permission.FOREGROUND_SERVICE, android.permission.FOREGROUND_SERVICE_DATA_SYNC, android.permission.POST_NOTIFICATIONS, android.permission.VIBRATE, android.permission.WAKE_LOCK.
+No INTERNET, network-state, all-files, storage, developer, package-install or overlay permission.
+17 ARM64 native binaries; no libgtav_game.so in APK. 86 third-party license/notice files. APK v3 signature verified; package-time 16 KiB ZIP alignment check passed.
+Genuine missing game function imports are expected until the user generates a game library. Static native closure explicitly permits 107 game-interface symbols; it is not an end-to-end dynamic game-load result.
+
+INSTALLER REGRESSION — PASS (FRESH HOST TEST)
+Command: ANDROID_NDK_HOME=<ndk-r29> tests/run_thor_install_test.sh
+Output:
+PASS: 173 native installer assertions; real synthetic ARM64 objects compiled and shared libraries linked.
+Scope: host NDK tools target Android AArch64; no game assets or Android device execution.
+Coverage includes compilation/cache receipts, corruption and interrupted work, source hashes, required partitions, cancellation/process trees, response-file linking and actual synthetic AArch64 shared-library closure. This is host NDK execution, separate from the ARM64 userspace test below.
+
+NATIVE BOOTSTRAP AND SWAPCHAIN POLICY REGRESSIONS — PASS (FRESH HOST TESTS)
+Native launch regression verification — 2026-11-27 UTC
+Scope: host C++ and filesystem tests only. No Android GPU, device installation, game media, or gameplay execution.
+
+$ g++ -std=c++20 -O2 -Wall -Wextra -Werror tests/thor_swapchain_policy_test.cpp -o /tmp/thor_swapchain_policy_test
+exit_code=0
+
+$ /tmp/thor_swapchain_policy_test
+PASS: Vulkan swapchain zero/finite maxima and valid minimum-count constraints (host policy test; no GPU execution).
+exit_code=0
+
+$ g++ -std=c++20 -O2 -Wall -Wextra -Werror -pthread tests/thor_boot_log_test.cpp -o /tmp/thor_boot_log_test
+exit_code=0
+
+$ /tmp/thor_boot_log_test
+PASS: Native bootstrap atomic status, session binding, sticky failures, concurrent writers, Java property escaping, bounded log and path checks (host filesystem test).
+exit_code=0
+
+REAL ARM64 USERSPACE SMOKE — PASS (FRESH FINAL APK)
+Command: python3 tools/thor/arm64_smoke.py --apk dist/Thor-GTAV-Native-0.5.0-thor2.apk --ndk <ndk-r29> --qemu <qemu-aarch64> --sysroot <genuine-AOSP-Bionic-sysroot> --out <separate-test-output>
+APK-bound full command/output/input-hash record: verification/arm64-smoke-results.json in the corresponding source archive.
+Smoke result JSON SHA-256: 90c0c65b4c8da21b3d68a3b72da67054c70761803f35ec92b289707cebabdaae
+Used QEMU user 10.0.13 and genuine Android 13 Bionic runtime/APEX plus real AOSP liblog and VNDK libc++ implementation libraries. No NDK runtime stub or invented Android API implementation was substituted.
+QEMU version: exit 0; elapsed 0.003 seconds.
+qemu-aarch64 version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+Copyright (c) 2003-2025 Fabrice Bellard and the QEMU Project developers
+Packaged ARM64 clang version: exit 0; elapsed 0.244 seconds.
+clang version 19.1.5 (https://github.com/andrewnakas/gtav-recomp.git 895ec3695c6a3a2f965c14ab07536ad7ad1506d4)
+Target: aarch64-unknown-linux-android30
+Thread model: posix
+InstalledDir: /workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/apk-libs
+Packaged ARM64 LLD GNU flavor version: exit 0; elapsed 0.207 seconds.
+LLD 19.1.5 (https://github.com/andrewnakas/gtav-recomp.git 895ec3695c6a3a2f965c14ab07536ad7ad1506d4) (compatible with GNU linkers)
+Packaged ARM64 clang compiles original synthetic C: exit 0; elapsed 0.908 seconds.
+
+Packaged ARM64 LLD links response file with one worker: exit 0; elapsed 0.36 seconds.
+
+NDK cross-compiles actual ARM64 Bionic runner: exit 0; elapsed 0.055 seconds.
+
+Real Bionic dlopen and ARM64 function invocation: exit 0; elapsed 0.069 seconds.
+ARM64 function result: 43
+Packaged installer RTLD_NOW relocation and JNI symbol lookup: exit 0; elapsed 0.071 seconds.
+Real Bionic dlopen/dlsym passed: Java_com_gtavrecomp_app_InstallJob_nativeBuildGame
+All eight steps exited 0. The small authored ARM64 function returned 43 after real Bionic dlopen/dlsym. The final packaged installer relocated under RTLD_NOW and its Java_com_gtavrecomp_app_InstallJob_nativeBuildGame entry resolved; the JNI game-build method was not invoked.
+Bionic warning preserved in actual results: failed to find generated linker configuration from /linkerconfig/ld.config.txt. The userspace default namespace is not an Android application namespace.
+Runtime inputs and provenance:
+{
+  "test_date_utc": "2026-11-27",
+  "scope": "External developer-only QEMU user + real AOSP Bionic smoke-test inputs; absent from distributed APK and source archive.",
+  "runtime_inputs": [
+    {
+      "name": "qemu-user.deb",
+      "url": "https://deb.debian.org/debian/pool/main/q/qemu/qemu-user_10.0.13+ds-0+deb13u1_amd64.deb",
+      "bytes": 71089852,
+      "sha256": "ca6ede739327a20ae5a3498230c8a3a9a072c586e131bc6bcc1201eb1725e336",
+      "redistributed": false,
+      "authentication": "SHA-256 matches official Debian trixie Packages.xz metadata."
+    },
+    {
+      "name": "com.android.runtime-arm64.apex",
+      "url": "https://android.googlesource.com/platform/prebuilts/runtime/+/refs/heads/android13-release/mainline/runtime/apex/com.android.runtime-arm64.apex?format=TEXT",
+      "bytes": 8005092,
+      "sha256": "fdae2512aa90cb6b067c7db3ae81051cd7a1bc0a24925bf66c4c624a0520940e",
+      "redistributed": false,
+      "aosp_git_blob_sha1": "c100ff5b6886dca6daba5317c164a0711cc13884",
+      "transfer_encoding": "Decode Gitiles format=TEXT base64 before validating."
+    },
+    {
+      "name": "liblog.so",
+      "url": "https://android.googlesource.com/platform/prebuilts/runtime/+/refs/heads/android13-release/mainline/platform/impl/arm64/liblog.so?format=TEXT",
+      "bytes": 62176,
+      "sha256": "f1fefe109f013f94d5643cc0e40bbdbe011aa76c3174cd2a42ef0469e11aba49",
+      "redistributed": false,
+      "aosp_git_blob_sha1": "9d2c3f5225b0acb2932070f630d28b9e5509893d",
+      "transfer_encoding": "Decode Gitiles format=TEXT base64 before validating."
+    },
+    {
+      "name": "libc++.so",
+      "url": "https://android.googlesource.com/platform/prebuilts/vndk/v33/+/refs/heads/main/arm64/arch-arm64-armv8-a/shared/vndk-sp/libc++.so?format=TEXT",
+      "bytes": 704528,
+      "sha256": "58439a0b84a485062c28a931c596ebbd358dd9f9eaedb705578342aae420a82c",
+      "redistributed": false,
+      "aosp_git_blob_sha1": "db932bf58d8e868863a590d928d890ccabfa79c6",
+      "transfer_encoding": "Decode Gitiles format=TEXT base64 before validating."
+    }
+  ],
+  "extraction": "QEMU usr/bin/qemu-aarch64 extracted from Debian package; APEX apex_payload.img ext4 extracted using official Debian e2fsprogs debugfs; real implementation libraries placed under test sysroot/system/lib64. No API stub substitutions.",
+  "aosp_source_licenses": "See the corresponding official AOSP repositories. External binaries are not redistributed here.",
+  "device_gameplay_tested": false
+}
+
+RELEASE-CONTENT LIMITATIONS
+No player game media was used in this build/test environment. The authenticated upstream APK supplies generic compiler/runtime binaries; the rebuilt frontend does not contain defined original game functions, as checked by verify_native.py.
+No retail-byte comparison scan could be performed without the player game-derived comparison corpus. Build/provenance/name/symbol checks must not be described as a completed retail-byte taint scan.
+No emulator/device or gameplay benchmark success is inferred from host builds or the synthetic ARM64 smoke test.

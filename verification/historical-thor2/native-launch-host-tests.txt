@@ -1,0 +1,16 @@
+Native launch regression verification — 2026-11-27 UTC
+Scope: host C++ and filesystem tests only. No Android GPU, device installation, game media, or gameplay execution.
+
+$ g++ -std=c++20 -O2 -Wall -Wextra -Werror tests/thor_swapchain_policy_test.cpp -o /tmp/thor_swapchain_policy_test
+exit_code=0
+
+$ /tmp/thor_swapchain_policy_test
+PASS: Vulkan swapchain zero/finite maxima and valid minimum-count constraints (host policy test; no GPU execution).
+exit_code=0
+
+$ g++ -std=c++20 -O2 -Wall -Wextra -Werror -pthread tests/thor_boot_log_test.cpp -o /tmp/thor_boot_log_test
+exit_code=0
+
+$ /tmp/thor_boot_log_test
+PASS: Native bootstrap atomic status, session binding, sticky failures, concurrent writers, Java property escaping, bounded log and path checks (host filesystem test).
+exit_code=0

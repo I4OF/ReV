@@ -1,0 +1,194 @@
+{
+  "scope": "Real ARM64 userspace compiler, linker, synthetic DSO call and installer dlopen under QEMU user with authentic AOSP Bionic.",
+  "not_tested": [
+    "Android APK installation or Activity/Service lifecycle",
+    "Android app linker namespaces or SELinux",
+    "Vulkan or graphics drivers",
+    "GTA V code generation or gameplay",
+    "AYN Thor performance, memory or temperature"
+  ],
+  "apk_sha256": "f3e456e8405abf78f1276d0fe9a55ebd7115ae806ef7d8614154b4d1629469f9",
+  "input_files": {
+    "apk:libclang_exe.so": "b4d401386804d7ab979b6d18748381be74208dcf6518e9faaefd28e2758d5224",
+    "apk:liblld_exe.so": "f83d2a2d7d421ba44487928c7b62340b28c6e9b99b02af6c943b51d94854cc39",
+    "apk:libc++_shared.so": "7d32ac342ef0c04bd0ecb6215eb6af4de9932ff726a04294fb9d8534297bf9b3",
+    "apk:libgtav_setup.so": "9be1684965af9dc8dd01a96f8f91de07ccb204434446987cccaaf108f0cd3662",
+    "qemu-aarch64": "73cc2584f119f9e74c85c0a8549dbb6fd104ae3897a06a7500797f9e5b4d0943",
+    "sysroot:apex/com.android.runtime/bin/linker64": "5a56cb084328e771d8dac89c4dbe4791b1d6492978791047f844469aa400226c",
+    "sysroot:apex/com.android.runtime/lib64/bionic/libc.so": "0dc51874ec8e626f943209e2ccc826667004f08c042abb2580516eb8080210b8",
+    "sysroot:apex/com.android.runtime/lib64/bionic/libm.so": "d828be643fcd8e341d4023c570c02005ec476fb71458b219ec802e05cac6007b",
+    "sysroot:apex/com.android.runtime/lib64/bionic/libdl.so": "7d906eb1dc0cb2866ddcd2e9f2e4585c73a18b29df09cb39a9aeefc2a61587c0",
+    "sysroot:system/lib64/liblog.so": "f1fefe109f013f94d5643cc0e40bbdbe011aa76c3174cd2a42ef0469e11aba49",
+    "sysroot:system/lib64/libc++.so": "58439a0b84a485062c28a931c596ebbd358dd9f9eaedb705578342aae420a82c",
+    "ndk:source.properties": "716f3518a923198cfab037abb32dc3f1b1f7e9a9dcdcda6b66be5906215d2658",
+    "ndk:clang": "cf2d40be93fb6051d3a66f5d6bdd24ccbe6595913040460f3607a241d562af76"
+  },
+  "steps": [
+    {
+      "name": "QEMU version",
+      "argv": [
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/host-tools/qemu-aarch64",
+        "--version"
+      ],
+      "exit_code": 0,
+      "seconds": 0.003,
+      "stdout": "qemu-aarch64 version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)\nCopyright (c) 2003-2025 Fabrice Bellard and the QEMU Project developers\n",
+      "stderr": ""
+    },
+    {
+      "name": "Packaged ARM64 clang version",
+      "argv": [
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/host-tools/qemu-aarch64",
+        "-cpu",
+        "max",
+        "-L",
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/sysroot",
+        "-E",
+        "LD_LIBRARY_PATH=/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/apk-libs:/workspace/scratch/c5f56f15d36a/android-arm64-harness/sysroot/apex/com.android.runtime/lib64/bionic:/workspace/scratch/c5f56f15d36a/android-arm64-harness/sysroot/system/lib64",
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/apk-libs/libclang_exe.so",
+        "--version"
+      ],
+      "exit_code": 0,
+      "seconds": 0.244,
+      "stdout": "clang version 19.1.5 (https://github.com/andrewnakas/gtav-recomp.git 895ec3695c6a3a2f965c14ab07536ad7ad1506d4)\nTarget: aarch64-unknown-linux-android30\nThread model: posix\nInstalledDir: /workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/apk-libs\n",
+      "stderr": "linker: Warning: failed to find generated linker configuration from \"/linkerconfig/ld.config.txt\"\nWARNING: linker: Warning: failed to find generated linker configuration from \"/linkerconfig/ld.config.txt\"\n"
+    },
+    {
+      "name": "Packaged ARM64 LLD GNU flavor version",
+      "argv": [
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/host-tools/qemu-aarch64",
+        "-cpu",
+        "max",
+        "-L",
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/sysroot",
+        "-E",
+        "LD_LIBRARY_PATH=/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/apk-libs:/workspace/scratch/c5f56f15d36a/android-arm64-harness/sysroot/apex/com.android.runtime/lib64/bionic:/workspace/scratch/c5f56f15d36a/android-arm64-harness/sysroot/system/lib64",
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/apk-libs/liblld_exe.so",
+        "-flavor",
+        "gnu",
+        "--version"
+      ],
+      "exit_code": 0,
+      "seconds": 0.207,
+      "stdout": "LLD 19.1.5 (https://github.com/andrewnakas/gtav-recomp.git 895ec3695c6a3a2f965c14ab07536ad7ad1506d4) (compatible with GNU linkers)\n",
+      "stderr": "linker: Warning: failed to find generated linker configuration from \"/linkerconfig/ld.config.txt\"\nWARNING: linker: Warning: failed to find generated linker configuration from \"/linkerconfig/ld.config.txt\"\n"
+    },
+    {
+      "name": "Packaged ARM64 clang compiles original synthetic C",
+      "argv": [
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/host-tools/qemu-aarch64",
+        "-cpu",
+        "max",
+        "-L",
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/sysroot",
+        "-E",
+        "LD_LIBRARY_PATH=/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/apk-libs:/workspace/scratch/c5f56f15d36a/android-arm64-harness/sysroot/apex/com.android.runtime/lib64/bionic:/workspace/scratch/c5f56f15d36a/android-arm64-harness/sysroot/system/lib64",
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/apk-libs/libclang_exe.so",
+        "--target=aarch64-linux-android30",
+        "-ffreestanding",
+        "-fPIC",
+        "-fno-stack-protector",
+        "-nostdinc",
+        "-O2",
+        "-c",
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/probe.c",
+        "-o",
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/probe.o"
+      ],
+      "exit_code": 0,
+      "seconds": 0.908,
+      "stdout": "",
+      "stderr": "linker: Warning: failed to find generated linker configuration from \"/linkerconfig/ld.config.txt\"\nWARNING: linker: Warning: failed to find generated linker configuration from \"/linkerconfig/ld.config.txt\"\n"
+    },
+    {
+      "name": "Packaged ARM64 LLD links response file with one worker",
+      "argv": [
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/host-tools/qemu-aarch64",
+        "-cpu",
+        "max",
+        "-L",
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/sysroot",
+        "-E",
+        "LD_LIBRARY_PATH=/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/apk-libs:/workspace/scratch/c5f56f15d36a/android-arm64-harness/sysroot/apex/com.android.runtime/lib64/bionic:/workspace/scratch/c5f56f15d36a/android-arm64-harness/sysroot/system/lib64",
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/apk-libs/liblld_exe.so",
+        "-flavor",
+        "gnu",
+        "--threads=1",
+        "-shared",
+        "-soname",
+        "libthor_probe.so",
+        "-z",
+        "now",
+        "-o",
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/libthor_probe.so",
+        "@/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/link.rsp"
+      ],
+      "exit_code": 0,
+      "seconds": 0.36,
+      "stdout": "",
+      "stderr": "linker: Warning: failed to find generated linker configuration from \"/linkerconfig/ld.config.txt\"\nWARNING: linker: Warning: failed to find generated linker configuration from \"/linkerconfig/ld.config.txt\"\n"
+    },
+    {
+      "name": "NDK cross-compiles actual ARM64 Bionic runner",
+      "argv": [
+        "/workspace/scratch/c5f56f15d36a/native-build-tools/android-ndk-r29/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android30-clang",
+        "-O2",
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/probe_runner.c",
+        "-ldl",
+        "-o",
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/probe_runner"
+      ],
+      "exit_code": 0,
+      "seconds": 0.055,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "Real Bionic dlopen and ARM64 function invocation",
+      "argv": [
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/host-tools/qemu-aarch64",
+        "-cpu",
+        "max",
+        "-L",
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/sysroot",
+        "-E",
+        "LD_LIBRARY_PATH=/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/apk-libs:/workspace/scratch/c5f56f15d36a/android-arm64-harness/sysroot/apex/com.android.runtime/lib64/bionic:/workspace/scratch/c5f56f15d36a/android-arm64-harness/sysroot/system/lib64",
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/probe_runner",
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/libthor_probe.so"
+      ],
+      "exit_code": 0,
+      "seconds": 0.069,
+      "stdout": "ARM64 function result: 43\n",
+      "stderr": "linker: Warning: failed to find generated linker configuration from \"/linkerconfig/ld.config.txt\"\nWARNING: linker: Warning: failed to find generated linker configuration from \"/linkerconfig/ld.config.txt\"\n"
+    },
+    {
+      "name": "Packaged installer RTLD_NOW relocation and JNI symbol lookup",
+      "argv": [
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/host-tools/qemu-aarch64",
+        "-cpu",
+        "max",
+        "-L",
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/sysroot",
+        "-E",
+        "LD_LIBRARY_PATH=/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/apk-libs:/workspace/scratch/c5f56f15d36a/android-arm64-harness/sysroot/apex/com.android.runtime/lib64/bionic:/workspace/scratch/c5f56f15d36a/android-arm64-harness/sysroot/system/lib64",
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/probe_runner",
+        "/workspace/scratch/c5f56f15d36a/android-arm64-harness/thor2-final/apk-libs/libgtav_setup.so",
+        "Java_com_gtavrecomp_app_InstallJob_nativeBuildGame"
+      ],
+      "exit_code": 0,
+      "seconds": 0.071,
+      "stdout": "Real Bionic dlopen/dlsym passed: Java_com_gtavrecomp_app_InstallJob_nativeBuildGame\n",
+      "stderr": "linker: Warning: failed to find generated linker configuration from \"/linkerconfig/ld.config.txt\"\nWARNING: linker: Warning: failed to find generated linker configuration from \"/linkerconfig/ld.config.txt\"\n"
+    }
+  ],
+  "environment_note": "Bionic may report missing /linkerconfig/ld.config.txt; its userspace fallback is not a complete Android OS.",
+  "generated_files": {
+    "probe.c": "2567e672669778520942d292180c85eaaea4608bca89e48dc6311f1065a7237b",
+    "probe.o": "b5cc023f40755e2c87a55606e1722f388958a9baacbf44e3bd5fd906c7689579",
+    "libthor_probe.so": "a649f1d470e0fb0fe81cba9a5029cbf5dd9a87274662334a741e23b61f8bd3e4",
+    "link.rsp": "d5026d32b5e993d04a0169412378b863328b9d4fe5486fea34da62124182c8e1",
+    "probe_runner.c": "6fbc43cfa936fa614346f6f85a52730ac0f1ab12de7464c6da560135371f2a1e",
+    "probe_runner": "212283a0897b5c0e9a201356cbc3edc822759915b519fa141d08e373dad98f67"
+  },
+  "passed": true
+}
